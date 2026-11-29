@@ -1,6 +1,51 @@
 {
-  "updated": "2026-11-28 17:57 TWN",
+  "updated": "2026-11-29 17:59 TWN",
   "latestChanges": [
+    {
+      "date": 1795882019000,
+      "committedDate": "2026-11-28T16:06:59Z",
+      "header": "refactor: clear clippy warnings in the import loop and wav test (#8)",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/273d0ce6c49977220b9a3a4a468d46e5a534751d",
+      "sha": "273d0ce",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1795872013000,
+      "committedDate": "2026-11-28T13:20:13Z",
+      "header": "feat(vad): add FSMN-VAD and surface VAD runtime errors (#7)",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/ae70f9e235117f0446e9dc90ae2de02ab4497a81",
+      "sha": "ae70f9e",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1795864500000,
+      "committedDate": "2026-11-28T11:15:00Z",
+      "header": "perf: cut live path cost, add delta subtitles and fix import (#6)",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/978c0223fd15ec7475e500fb30a7d5f90732d6d4",
+      "sha": "978c022",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1795862557000,
+      "committedDate": "2026-11-28T10:42:37Z",
+      "header": "chore: sync latest changes [skip ci]",
+      "repo": ".github",
+      "url": "https://github.com/M2Station/.github/commit/3cc2bc2e2c8bf9570828c99a8d9ab9b0da340378",
+      "sha": "3cc2bc2",
+      "login": "github-actions[bot]"
+    },
+    {
+      "date": 1795860654000,
+      "committedDate": "2026-11-28T10:10:54Z",
+      "header": "feat(archive): one mixed session recording, AI title and audio import (#5)",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/7ee9e3848294b2f2ee16f8d4d1bc5999f25689b5",
+      "sha": "7ee9e38",
+      "login": "oahsiao"
+    },
     {
       "date": 1795852292000,
       "committedDate": "2026-11-28T07:51:32Z",
@@ -44,51 +89,6 @@
       "repo": "M2_ECHO",
       "url": "https://github.com/M2Station/M2_ECHO/commit/38d41fcbc38bf26b0c7c7c285178b4644ee870a2",
       "sha": "38d41fc",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1795797048000,
-      "committedDate": "2026-11-27T16:30:48Z",
-      "header": "docs(readme): document multi-arch builds and monitor scaling",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/8e36ab79a5935e23b3f515e7649048ccb28ced96",
-      "sha": "8e36ab7",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1795797045000,
-      "committedDate": "2026-11-27T16:30:45Z",
-      "header": "feat(window): scale the window and fonts to the monitor",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/cff7909cfd454459f6340ff7951398770f81f89c",
-      "sha": "cff7909",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1795797037000,
-      "committedDate": "2026-11-27T16:30:37Z",
-      "header": "feat(build): build and publish x64 and ARM64 side by side",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/1ae0bf325ae870603ab910961bb1039202f7e357",
-      "sha": "1ae0bf3",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1795777724000,
-      "committedDate": "2026-11-27T11:08:44Z",
-      "header": "chore: sync latest changes [skip ci]",
-      "repo": ".github",
-      "url": "https://github.com/M2Station/.github/commit/1095aac63691105eb8176c14b18e9a2cf06fb866",
-      "sha": "1095aac",
-      "login": "github-actions[bot]"
-    },
-    {
-      "date": 1795776889000,
-      "committedDate": "2026-11-27T10:54:49Z",
-      "header": "fix(presentations): keep unassigned EVENTs out of MAIN chapters",
-      "repo": "M2_TIMELINE",
-      "url": "https://github.com/M2Station/M2_TIMELINE/commit/66f7dceffe1411eb8de4f042efdc245deec594ab",
-      "sha": "66f7dce",
       "login": "oahsiao"
     }
   ]

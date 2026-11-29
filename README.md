@@ -57,16 +57,16 @@
 > Newest commits across all org repos · click a commit to open the change
 
 <!-- LATEST-CHANGES:START -->
-01. [`M2_ECHO@b76c63f`](https://github.com/M2Station/M2_ECHO/commit/b76c63f496e0baf81fb213ec52ce9b21c7218c3e) — feat(vad): add TEN VAD as a selectable engine · `2026-11-28` · oahsiao
-02. [`M2_ECHO@208f063`](https://github.com/M2Station/M2_ECHO/commit/208f0631e22e6efa8e7983033c3bdefb463901d6) — fix(build): install and use the ARM64 toolchain end to end · `2026-11-28` · oahsiao
-03. [`M2_ECHO@84cd7a4`](https://github.com/M2Station/M2_ECHO/commit/84cd7a4e6d187729e6e9fd2c9c5f1476edb18377) — feat(translate): skip the LLM for segments that are alrea... · `2026-11-28` · oahsiao
-04. [`M2_ECHO@8927e78`](https://github.com/M2Station/M2_ECHO/commit/8927e786b6f1ad560c7eca5c838d10e7626bc9b1) — merge(main): integrate the UI design system from origin/main · `2026-11-28` · oahsiao
-05. [`M2_ECHO@38d41fc`](https://github.com/M2Station/M2_ECHO/commit/38d41fcbc38bf26b0c7c7c285178b4644ee870a2) — feat: rebuild the UI on an M2 ECHO component design syste... · `2026-11-28` · oahsiao
-06. [`M2_ECHO@8e36ab7`](https://github.com/M2Station/M2_ECHO/commit/8e36ab79a5935e23b3f515e7649048ccb28ced96) — docs(readme): document multi-arch builds and monitor scaling · `2026-11-27` · oahsiao
-07. [`M2_ECHO@cff7909`](https://github.com/M2Station/M2_ECHO/commit/cff7909cfd454459f6340ff7951398770f81f89c) — feat(window): scale the window and fonts to the monitor · `2026-11-27` · oahsiao
-08. [`M2_ECHO@1ae0bf3`](https://github.com/M2Station/M2_ECHO/commit/1ae0bf325ae870603ab910961bb1039202f7e357) — feat(build): build and publish x64 and ARM64 side by side · `2026-11-27` · oahsiao
-09. [`.github@1095aac`](https://github.com/M2Station/.github/commit/1095aac63691105eb8176c14b18e9a2cf06fb866) — chore: sync latest changes [skip ci] · `2026-11-27` · github-actions[bot]
-10. [`M2_TIMELINE@66f7dce`](https://github.com/M2Station/M2_TIMELINE/commit/66f7dceffe1411eb8de4f042efdc245deec594ab) — fix(presentations): keep unassigned EVENTs out of MAIN ch... · `2026-11-27` · oahsiao
+01. [`M2_ECHO@273d0ce`](https://github.com/M2Station/M2_ECHO/commit/273d0ce6c49977220b9a3a4a468d46e5a534751d) — refactor: clear clippy warnings in the import loop and wa... · `2026-11-28` · oahsiao
+02. [`M2_ECHO@ae70f9e`](https://github.com/M2Station/M2_ECHO/commit/ae70f9e235117f0446e9dc90ae2de02ab4497a81) — feat(vad): add FSMN-VAD and surface VAD runtime errors (#7) · `2026-11-28` · oahsiao
+03. [`M2_ECHO@978c022`](https://github.com/M2Station/M2_ECHO/commit/978c0223fd15ec7475e500fb30a7d5f90732d6d4) — perf: cut live path cost, add delta subtitles and fix imp... · `2026-11-28` · oahsiao
+04. [`.github@3cc2bc2`](https://github.com/M2Station/.github/commit/3cc2bc2e2c8bf9570828c99a8d9ab9b0da340378) — chore: sync latest changes [skip ci] · `2026-11-28` · github-actions[bot]
+05. [`M2_ECHO@7ee9e38`](https://github.com/M2Station/M2_ECHO/commit/7ee9e3848294b2f2ee16f8d4d1bc5999f25689b5) — feat(archive): one mixed session recording, AI title and ... · `2026-11-28` · oahsiao
+06. [`M2_ECHO@b76c63f`](https://github.com/M2Station/M2_ECHO/commit/b76c63f496e0baf81fb213ec52ce9b21c7218c3e) — feat(vad): add TEN VAD as a selectable engine · `2026-11-28` · oahsiao
+07. [`M2_ECHO@208f063`](https://github.com/M2Station/M2_ECHO/commit/208f0631e22e6efa8e7983033c3bdefb463901d6) — fix(build): install and use the ARM64 toolchain end to end · `2026-11-28` · oahsiao
+08. [`M2_ECHO@84cd7a4`](https://github.com/M2Station/M2_ECHO/commit/84cd7a4e6d187729e6e9fd2c9c5f1476edb18377) — feat(translate): skip the LLM for segments that are alrea... · `2026-11-28` · oahsiao
+09. [`M2_ECHO@8927e78`](https://github.com/M2Station/M2_ECHO/commit/8927e786b6f1ad560c7eca5c838d10e7626bc9b1) — merge(main): integrate the UI design system from origin/main · `2026-11-28` · oahsiao
+10. [`M2_ECHO@38d41fc`](https://github.com/M2Station/M2_ECHO/commit/38d41fcbc38bf26b0c7c7c285178b4644ee870a2) — feat: rebuild the UI on an M2 ECHO component design syste... · `2026-11-28` · oahsiao
 <!-- LATEST-CHANGES:END -->
 
 ---
