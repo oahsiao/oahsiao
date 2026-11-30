@@ -1,95 +1,95 @@
 {
-  "updated": "2026-11-29 17:59 TWN",
+  "updated": "2026-11-30 19:17 TWN",
   "latestChanges": [
     {
-      "date": 1795882019000,
-      "committedDate": "2026-11-28T16:06:59Z",
-      "header": "refactor: clear clippy warnings in the import loop and wav test (#8)",
+      "date": 1796034946000,
+      "committedDate": "2026-11-30T10:35:46Z",
+      "header": "feat(perf,asr): measure the corrected text and cap the ASR stall at 20 s (#13)",
       "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/273d0ce6c49977220b9a3a4a468d46e5a534751d",
-      "sha": "273d0ce",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/c99c57b97fe4a3b32e290f8d94ad72d4a4aba683",
+      "sha": "c99c57b",
       "login": "oahsiao"
     },
     {
-      "date": 1795872013000,
-      "committedDate": "2026-11-28T13:20:13Z",
-      "header": "feat(vad): add FSMN-VAD and surface VAD runtime errors (#7)",
+      "date": 1796026075000,
+      "committedDate": "2026-11-30T08:07:55Z",
+      "header": "chore(release): bump version to 0.1.16",
       "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/ae70f9e235117f0446e9dc90ae2de02ab4497a81",
-      "sha": "ae70f9e",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/8d47c1eaafed0742c91431921c6c5024029db317",
+      "sha": "8d47c1e",
       "login": "oahsiao"
     },
     {
-      "date": 1795864500000,
-      "committedDate": "2026-11-28T11:15:00Z",
-      "header": "perf: cut live path cost, add delta subtitles and fix import (#6)",
+      "date": 1796026075000,
+      "committedDate": "2026-11-30T08:07:55Z",
+      "header": "fix(build): keep the release script runnable without --installer",
       "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/978c0223fd15ec7475e500fb30a7d5f90732d6d4",
-      "sha": "978c022",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/5df347b16b66aa236f9405df22b5a7857c31cc8c",
+      "sha": "5df347b",
       "login": "oahsiao"
     },
     {
-      "date": 1795862557000,
-      "committedDate": "2026-11-28T10:42:37Z",
+      "date": 1796026073000,
+      "committedDate": "2026-11-30T08:07:53Z",
+      "header": "fix(audio): negotiate the AAC format Windows actually offers",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/fefc42a05b5972ef41b9fd2e3ae40ec4feac7b64",
+      "sha": "fefc42a",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1796026006000,
+      "committedDate": "2026-11-30T08:06:46Z",
+      "header": "chore(m2-echo): publish v0.1.16",
+      "repo": "M2_PUBLIC_RELEASE",
+      "url": "https://github.com/M2Station/M2_PUBLIC_RELEASE/commit/a5cd6bdedc42c97e93a78ff3c16f2cc7b706f65b",
+      "sha": "a5cd6bd",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1796023101000,
+      "committedDate": "2026-11-30T07:18:21Z",
+      "header": "feat(perf,auth): offline accuracy harness and account login whitelist (#12)",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/d4e20320f245ceee07f8eeb9120893dcfc2bf112",
+      "sha": "d4e2032",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1796013126000,
+      "committedDate": "2026-11-30T04:32:06Z",
+      "header": "+v-ifyan@microsoft.com",
+      "repo": "M2_DEVOPS",
+      "url": "https://github.com/M2Station/M2_DEVOPS/commit/d9118f055ad533909704b87c49e33a41f9cedc29",
+      "sha": "d9118f0",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1796012445000,
+      "committedDate": "2026-11-30T04:20:45Z",
+      "header": "feat(hub): default to the built-in hub and publish from the admin page (#11)",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/bd0e2e35d893642e109faa9954afe84cb77db76a",
+      "sha": "bd0e2e3",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1795972907000,
+      "committedDate": "2026-11-29T17:21:47Z",
+      "header": "feat(vocab): auto-evolving vocabulary, hub and connection probes (#10)",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/d788d1a2e20801f9ed655cb4b398ee5ba9f16778",
+      "sha": "d788d1a",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1795949218000,
+      "committedDate": "2026-11-29T10:46:58Z",
       "header": "chore: sync latest changes [skip ci]",
       "repo": ".github",
-      "url": "https://github.com/M2Station/.github/commit/3cc2bc2e2c8bf9570828c99a8d9ab9b0da340378",
-      "sha": "3cc2bc2",
+      "url": "https://github.com/M2Station/.github/commit/f6cf35f1359a46c3385aa3605601adee422fb8c8",
+      "sha": "f6cf35f",
       "login": "github-actions[bot]"
-    },
-    {
-      "date": 1795860654000,
-      "committedDate": "2026-11-28T10:10:54Z",
-      "header": "feat(archive): one mixed session recording, AI title and audio import (#5)",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/7ee9e3848294b2f2ee16f8d4d1bc5999f25689b5",
-      "sha": "7ee9e38",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1795852292000,
-      "committedDate": "2026-11-28T07:51:32Z",
-      "header": "feat(vad): add TEN VAD as a selectable engine",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/b76c63f496e0baf81fb213ec52ce9b21c7218c3e",
-      "sha": "b76c63f",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1795850521000,
-      "committedDate": "2026-11-28T07:22:01Z",
-      "header": "fix(build): install and use the ARM64 toolchain end to end",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/208f0631e22e6efa8e7983033c3bdefb463901d6",
-      "sha": "208f063",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1795850514000,
-      "committedDate": "2026-11-28T07:21:54Z",
-      "header": "feat(translate): skip the LLM for segments that are already Chinese",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/84cd7a4e6d187729e6e9fd2c9c5f1476edb18377",
-      "sha": "84cd7a4",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1795846142000,
-      "committedDate": "2026-11-28T06:09:02Z",
-      "header": "merge(main): integrate the UI design system from origin/main",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/8927e786b6f1ad560c7eca5c838d10e7626bc9b1",
-      "sha": "8927e78",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1795845655000,
-      "committedDate": "2026-11-28T06:00:55Z",
-      "header": "feat: rebuild the UI on an M2 ECHO component design system (#4)",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/38d41fcbc38bf26b0c7c7c285178b4644ee870a2",
-      "sha": "38d41fc",
-      "login": "oahsiao"
     }
   ]
 }

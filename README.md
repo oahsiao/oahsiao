@@ -57,16 +57,16 @@
 > Newest commits across all org repos · click a commit to open the change
 
 <!-- LATEST-CHANGES:START -->
-01. [`M2_ECHO@273d0ce`](https://github.com/M2Station/M2_ECHO/commit/273d0ce6c49977220b9a3a4a468d46e5a534751d) — refactor: clear clippy warnings in the import loop and wa... · `2026-11-28` · oahsiao
-02. [`M2_ECHO@ae70f9e`](https://github.com/M2Station/M2_ECHO/commit/ae70f9e235117f0446e9dc90ae2de02ab4497a81) — feat(vad): add FSMN-VAD and surface VAD runtime errors (#7) · `2026-11-28` · oahsiao
-03. [`M2_ECHO@978c022`](https://github.com/M2Station/M2_ECHO/commit/978c0223fd15ec7475e500fb30a7d5f90732d6d4) — perf: cut live path cost, add delta subtitles and fix imp... · `2026-11-28` · oahsiao
-04. [`.github@3cc2bc2`](https://github.com/M2Station/.github/commit/3cc2bc2e2c8bf9570828c99a8d9ab9b0da340378) — chore: sync latest changes [skip ci] · `2026-11-28` · github-actions[bot]
-05. [`M2_ECHO@7ee9e38`](https://github.com/M2Station/M2_ECHO/commit/7ee9e3848294b2f2ee16f8d4d1bc5999f25689b5) — feat(archive): one mixed session recording, AI title and ... · `2026-11-28` · oahsiao
-06. [`M2_ECHO@b76c63f`](https://github.com/M2Station/M2_ECHO/commit/b76c63f496e0baf81fb213ec52ce9b21c7218c3e) — feat(vad): add TEN VAD as a selectable engine · `2026-11-28` · oahsiao
-07. [`M2_ECHO@208f063`](https://github.com/M2Station/M2_ECHO/commit/208f0631e22e6efa8e7983033c3bdefb463901d6) — fix(build): install and use the ARM64 toolchain end to end · `2026-11-28` · oahsiao
-08. [`M2_ECHO@84cd7a4`](https://github.com/M2Station/M2_ECHO/commit/84cd7a4e6d187729e6e9fd2c9c5f1476edb18377) — feat(translate): skip the LLM for segments that are alrea... · `2026-11-28` · oahsiao
-09. [`M2_ECHO@8927e78`](https://github.com/M2Station/M2_ECHO/commit/8927e786b6f1ad560c7eca5c838d10e7626bc9b1) — merge(main): integrate the UI design system from origin/main · `2026-11-28` · oahsiao
-10. [`M2_ECHO@38d41fc`](https://github.com/M2Station/M2_ECHO/commit/38d41fcbc38bf26b0c7c7c285178b4644ee870a2) — feat: rebuild the UI on an M2 ECHO component design syste... · `2026-11-28` · oahsiao
+01. [`M2_ECHO@c99c57b`](https://github.com/M2Station/M2_ECHO/commit/c99c57b97fe4a3b32e290f8d94ad72d4a4aba683) — feat(perf,asr): measure the corrected text and cap the AS... · `2026-11-30` · oahsiao
+02. [`M2_ECHO@8d47c1e`](https://github.com/M2Station/M2_ECHO/commit/8d47c1eaafed0742c91431921c6c5024029db317) — chore(release): bump version to 0.1.16 · `2026-11-30` · oahsiao
+03. [`M2_ECHO@5df347b`](https://github.com/M2Station/M2_ECHO/commit/5df347b16b66aa236f9405df22b5a7857c31cc8c) — fix(build): keep the release script runnable without --in... · `2026-11-30` · oahsiao
+04. [`M2_ECHO@fefc42a`](https://github.com/M2Station/M2_ECHO/commit/fefc42a05b5972ef41b9fd2e3ae40ec4feac7b64) — fix(audio): negotiate the AAC format Windows actually offers · `2026-11-30` · oahsiao
+05. [`M2_PUBLIC_RELEASE@a5cd6bd`](https://github.com/M2Station/M2_PUBLIC_RELEASE/commit/a5cd6bdedc42c97e93a78ff3c16f2cc7b706f65b) — chore(m2-echo): publish v0.1.16 · `2026-11-30` · oahsiao
+06. [`M2_ECHO@d4e2032`](https://github.com/M2Station/M2_ECHO/commit/d4e20320f245ceee07f8eeb9120893dcfc2bf112) — feat(perf,auth): offline accuracy harness and account log... · `2026-11-30` · oahsiao
+07. [`M2_DEVOPS@d9118f0`](https://github.com/M2Station/M2_DEVOPS/commit/d9118f055ad533909704b87c49e33a41f9cedc29) — +v-ifyan@microsoft.com · `2026-11-30` · oahsiao
+08. [`M2_ECHO@bd0e2e3`](https://github.com/M2Station/M2_ECHO/commit/bd0e2e35d893642e109faa9954afe84cb77db76a) — feat(hub): default to the built-in hub and publish from t... · `2026-11-30` · oahsiao
+09. [`M2_ECHO@d788d1a`](https://github.com/M2Station/M2_ECHO/commit/d788d1a2e20801f9ed655cb4b398ee5ba9f16778) — feat(vocab): auto-evolving vocabulary, hub and connection... · `2026-11-29` · oahsiao
+10. [`.github@f6cf35f`](https://github.com/M2Station/.github/commit/f6cf35f1359a46c3385aa3605601adee422fb8c8) — chore: sync latest changes [skip ci] · `2026-11-29` · github-actions[bot]
 <!-- LATEST-CHANGES:END -->
 
 ---
