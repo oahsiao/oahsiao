@@ -57,16 +57,16 @@
 > Newest commits across all org repos · click a commit to open the change
 
 <!-- LATEST-CHANGES:START -->
-01. [`M2_ECHO@c99c57b`](https://github.com/M2Station/M2_ECHO/commit/c99c57b97fe4a3b32e290f8d94ad72d4a4aba683) — feat(perf,asr): measure the corrected text and cap the AS... · `2026-11-30` · oahsiao
-02. [`M2_ECHO@8d47c1e`](https://github.com/M2Station/M2_ECHO/commit/8d47c1eaafed0742c91431921c6c5024029db317) — chore(release): bump version to 0.1.16 · `2026-11-30` · oahsiao
-03. [`M2_ECHO@5df347b`](https://github.com/M2Station/M2_ECHO/commit/5df347b16b66aa236f9405df22b5a7857c31cc8c) — fix(build): keep the release script runnable without --in... · `2026-11-30` · oahsiao
-04. [`M2_ECHO@fefc42a`](https://github.com/M2Station/M2_ECHO/commit/fefc42a05b5972ef41b9fd2e3ae40ec4feac7b64) — fix(audio): negotiate the AAC format Windows actually offers · `2026-11-30` · oahsiao
-05. [`M2_PUBLIC_RELEASE@a5cd6bd`](https://github.com/M2Station/M2_PUBLIC_RELEASE/commit/a5cd6bdedc42c97e93a78ff3c16f2cc7b706f65b) — chore(m2-echo): publish v0.1.16 · `2026-11-30` · oahsiao
-06. [`M2_ECHO@d4e2032`](https://github.com/M2Station/M2_ECHO/commit/d4e20320f245ceee07f8eeb9120893dcfc2bf112) — feat(perf,auth): offline accuracy harness and account log... · `2026-11-30` · oahsiao
-07. [`M2_DEVOPS@d9118f0`](https://github.com/M2Station/M2_DEVOPS/commit/d9118f055ad533909704b87c49e33a41f9cedc29) — +v-ifyan@microsoft.com · `2026-11-30` · oahsiao
-08. [`M2_ECHO@bd0e2e3`](https://github.com/M2Station/M2_ECHO/commit/bd0e2e35d893642e109faa9954afe84cb77db76a) — feat(hub): default to the built-in hub and publish from t... · `2026-11-30` · oahsiao
-09. [`M2_ECHO@d788d1a`](https://github.com/M2Station/M2_ECHO/commit/d788d1a2e20801f9ed655cb4b398ee5ba9f16778) — feat(vocab): auto-evolving vocabulary, hub and connection... · `2026-11-29` · oahsiao
-10. [`.github@f6cf35f`](https://github.com/M2Station/.github/commit/f6cf35f1359a46c3385aa3605601adee422fb8c8) — chore: sync latest changes [skip ci] · `2026-11-29` · github-actions[bot]
+01. [`M2_ECHO@9a3e156`](https://github.com/M2Station/M2_ECHO/commit/9a3e15644cb9812d88d460e4872339f4eb563f27) — style(vocab): square colour-filled selected nav item · `2026-12-01` · oahsiao
+02. [`M2_ECHO@60c1c60`](https://github.com/M2Station/M2_ECHO/commit/60c1c60f309212a635de815b03d143b519e24546) — feat(asr): optional ASR prompt with live budget gauge and... · `2026-12-01` · oahsiao
+03. [`M2_ECHO@bc5223f`](https://github.com/M2Station/M2_ECHO/commit/bc5223f3b6594547a258e67df783636d92e89dd1) — feat(update): release notes panel, DEV channel and update... · `2026-12-01` · oahsiao
+04. [`M2_PILOT@c08fedf`](https://github.com/M2Station/M2_PILOT/commit/c08fedf0d70b7c87a72b01acc5f6cdf74ee895c9) — add bat status (#64) · `2026-12-01` · harry1419
+05. [`M2_PILOT@9943392`](https://github.com/M2Station/M2_PILOT/commit/99433924088131406c40f14514421c8012a13e2c) — Add CPU prochot feature (#65) · `2026-12-01` · harry1419
+06. [`M2_PILOT@cc6cac5`](https://github.com/M2Station/M2_PILOT/commit/cc6cac50165a2f5a3ce4ae8e2a54332567c36878) — Support QC EDL and 8480 Bootchain flash on Host (#74) · `2026-12-01` · aaaaaayo
+07. [`M2_ECHO@5523e87`](https://github.com/M2Station/M2_ECHO/commit/5523e87f8f338ab012379aba2ca689402a19bcc7) — v0.1.17 · `2026-12-01` · oahsiao
+08. [`M2_PUBLIC_RELEASE@a64a45a`](https://github.com/M2Station/M2_PUBLIC_RELEASE/commit/a64a45a5a878dcb77319bc5afbb78e92a8056cc8) — chore(m2-echo): publish v0.1.17 · `2026-12-01` · oahsiao
+09. [`M2_ECHO@8d410fe`](https://github.com/M2Station/M2_ECHO/commit/8d410fecf764c0d2eeb661a4fcb32beec1bd5553) — feat(hub,auth,vocab): dashboard, SSO-only login and hub f... · `2026-12-01` · oahsiao
+10. [`M2_ECHO@71bc026`](https://github.com/M2Station/M2_ECHO/commit/71bc0266b8c87b6b1c5b846b87d9b529a3e91cf1) — feat(vocab,ui): feed the terminology table to the LLM and... · `2026-12-01` · oahsiao
 <!-- LATEST-CHANGES:END -->
 
 ---

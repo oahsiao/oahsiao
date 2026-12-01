@@ -1,95 +1,95 @@
 {
-  "updated": "2026-11-30 19:17 TWN",
+  "updated": "2026-12-02 02:53 TWN",
   "latestChanges": [
     {
-      "date": 1796034946000,
-      "committedDate": "2026-11-30T10:35:46Z",
-      "header": "feat(perf,asr): measure the corrected text and cap the ASR stall at 20 s (#13)",
+      "date": 1796151036000,
+      "committedDate": "2026-12-01T18:50:36Z",
+      "header": "style(vocab): square colour-filled selected nav item",
       "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/c99c57b97fe4a3b32e290f8d94ad72d4a4aba683",
-      "sha": "c99c57b",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/9a3e15644cb9812d88d460e4872339f4eb563f27",
+      "sha": "9a3e156",
       "login": "oahsiao"
     },
     {
-      "date": 1796026075000,
-      "committedDate": "2026-11-30T08:07:55Z",
-      "header": "chore(release): bump version to 0.1.16",
+      "date": 1796151025000,
+      "committedDate": "2026-12-01T18:50:25Z",
+      "header": "feat(asr): optional ASR prompt with live budget gauge and developer mode",
       "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/8d47c1eaafed0742c91431921c6c5024029db317",
-      "sha": "8d47c1e",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/60c1c60f309212a635de815b03d143b519e24546",
+      "sha": "60c1c60",
       "login": "oahsiao"
     },
     {
-      "date": 1796026075000,
-      "committedDate": "2026-11-30T08:07:55Z",
-      "header": "fix(build): keep the release script runnable without --installer",
+      "date": 1796141329000,
+      "committedDate": "2026-12-01T16:08:49Z",
+      "header": "feat(update): release notes panel, DEV channel and update rehearsal",
       "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/5df347b16b66aa236f9405df22b5a7857c31cc8c",
-      "sha": "5df347b",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/bc5223f3b6594547a258e67df783636d92e89dd1",
+      "sha": "bc5223f",
       "login": "oahsiao"
     },
     {
-      "date": 1796026073000,
-      "committedDate": "2026-11-30T08:07:53Z",
-      "header": "fix(audio): negotiate the AAC format Windows actually offers",
+      "date": 1796122127000,
+      "committedDate": "2026-12-01T10:48:47Z",
+      "header": "add bat status (#64)",
+      "repo": "M2_PILOT",
+      "url": "https://github.com/M2Station/M2_PILOT/commit/c08fedf0d70b7c87a72b01acc5f6cdf74ee895c9",
+      "sha": "c08fedf",
+      "login": "harry1419"
+    },
+    {
+      "date": 1796115813000,
+      "committedDate": "2026-12-01T09:03:33Z",
+      "header": "Add CPU prochot feature (#65)",
+      "repo": "M2_PILOT",
+      "url": "https://github.com/M2Station/M2_PILOT/commit/99433924088131406c40f14514421c8012a13e2c",
+      "sha": "9943392",
+      "login": "harry1419"
+    },
+    {
+      "date": 1796110547000,
+      "committedDate": "2026-12-01T07:35:47Z",
+      "header": "Support QC EDL and 8480 Bootchain flash on Host (#74)",
+      "repo": "M2_PILOT",
+      "url": "https://github.com/M2Station/M2_PILOT/commit/cc6cac50165a2f5a3ce4ae8e2a54332567c36878",
+      "sha": "cc6cac5",
+      "login": "aaaaaayo"
+    },
+    {
+      "date": 1796107866000,
+      "committedDate": "2026-12-01T06:51:06Z",
+      "header": "v0.1.17",
       "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/fefc42a05b5972ef41b9fd2e3ae40ec4feac7b64",
-      "sha": "fefc42a",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/5523e87f8f338ab012379aba2ca689402a19bcc7",
+      "sha": "5523e87",
       "login": "oahsiao"
     },
     {
-      "date": 1796026006000,
-      "committedDate": "2026-11-30T08:06:46Z",
-      "header": "chore(m2-echo): publish v0.1.16",
+      "date": 1796107592000,
+      "committedDate": "2026-12-01T06:46:32Z",
+      "header": "chore(m2-echo): publish v0.1.17",
       "repo": "M2_PUBLIC_RELEASE",
-      "url": "https://github.com/M2Station/M2_PUBLIC_RELEASE/commit/a5cd6bdedc42c97e93a78ff3c16f2cc7b706f65b",
-      "sha": "a5cd6bd",
+      "url": "https://github.com/M2Station/M2_PUBLIC_RELEASE/commit/a64a45a5a878dcb77319bc5afbb78e92a8056cc8",
+      "sha": "a64a45a",
       "login": "oahsiao"
     },
     {
-      "date": 1796023101000,
-      "committedDate": "2026-11-30T07:18:21Z",
-      "header": "feat(perf,auth): offline accuracy harness and account login whitelist (#12)",
+      "date": 1796107401000,
+      "committedDate": "2026-12-01T06:43:21Z",
+      "header": "feat(hub,auth,vocab): dashboard, SSO-only login and hub fallback (#16)",
       "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/d4e20320f245ceee07f8eeb9120893dcfc2bf112",
-      "sha": "d4e2032",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/8d410fecf764c0d2eeb661a4fcb32beec1bd5553",
+      "sha": "8d410fe",
       "login": "oahsiao"
     },
     {
-      "date": 1796013126000,
-      "committedDate": "2026-11-30T04:32:06Z",
-      "header": "+v-ifyan@microsoft.com",
-      "repo": "M2_DEVOPS",
-      "url": "https://github.com/M2Station/M2_DEVOPS/commit/d9118f055ad533909704b87c49e33a41f9cedc29",
-      "sha": "d9118f0",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1796012445000,
-      "committedDate": "2026-11-30T04:20:45Z",
-      "header": "feat(hub): default to the built-in hub and publish from the admin page (#11)",
+      "date": 1796093562000,
+      "committedDate": "2026-12-01T02:52:42Z",
+      "header": "feat(vocab,ui): feed the terminology table to the LLM and open the recordings folder (#14)",
       "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/bd0e2e35d893642e109faa9954afe84cb77db76a",
-      "sha": "bd0e2e3",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/71bc0266b8c87b6b1c5b846b87d9b529a3e91cf1",
+      "sha": "71bc026",
       "login": "oahsiao"
-    },
-    {
-      "date": 1795972907000,
-      "committedDate": "2026-11-29T17:21:47Z",
-      "header": "feat(vocab): auto-evolving vocabulary, hub and connection probes (#10)",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/d788d1a2e20801f9ed655cb4b398ee5ba9f16778",
-      "sha": "d788d1a",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1795949218000,
-      "committedDate": "2026-11-29T10:46:58Z",
-      "header": "chore: sync latest changes [skip ci]",
-      "repo": ".github",
-      "url": "https://github.com/M2Station/.github/commit/f6cf35f1359a46c3385aa3605601adee422fb8c8",
-      "sha": "f6cf35f",
-      "login": "github-actions[bot]"
     }
   ]
 }
