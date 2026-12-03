@@ -38,9 +38,9 @@
       <animate attributeName="height" from="0" to="4" dur="1s" begin="0.24s" fill="freeze"/>
       <animate attributeName="y" from="94" to="90" dur="1s" begin="0.24s" fill="freeze"/>
     </rect>
-    <rect x="182" y="75" width="16" height="19" fill="#00f5d4" opacity="0.39" rx="1">
-      <animate attributeName="height" from="0" to="19" dur="1s" begin="0.27s" fill="freeze"/>
-      <animate attributeName="y" from="94" to="75" dur="1s" begin="0.27s" fill="freeze"/>
+    <rect x="182" y="74" width="16" height="20" fill="#00f5d4" opacity="0.40" rx="1">
+      <animate attributeName="height" from="0" to="20" dur="1s" begin="0.27s" fill="freeze"/>
+      <animate attributeName="y" from="94" to="74" dur="1s" begin="0.27s" fill="freeze"/>
     </rect>
     <rect x="200" y="54" width="16" height="40" fill="#00f5d4" opacity="0.64" rx="1">
       <animate attributeName="height" from="0" to="40" dur="1s" begin="0.30s" fill="freeze"/>
@@ -70,11 +70,11 @@
       <animate attributeName="height" from="0" to="53" dur="1s" begin="0.48s" fill="freeze"/>
       <animate attributeName="y" from="94" to="41" dur="1s" begin="0.48s" fill="freeze"/>
     </rect>
-    <rect x="326" y="38" width="16" height="56" fill="#00f5d4" opacity="0.84" rx="1">
+    <rect x="326" y="38" width="16" height="56" fill="#00f5d4" opacity="0.85" rx="1">
       <animate attributeName="height" from="0" to="56" dur="1s" begin="0.51s" fill="freeze"/>
       <animate attributeName="y" from="94" to="38" dur="1s" begin="0.51s" fill="freeze"/>
     </rect>
-    <rect x="344" y="39" width="16" height="55" fill="#00f5d4" opacity="0.83" rx="1">
+    <rect x="344" y="39" width="16" height="55" fill="#00f5d4" opacity="0.84" rx="1">
       <animate attributeName="height" from="0" to="55" dur="1s" begin="0.54s" fill="freeze"/>
       <animate attributeName="y" from="94" to="39" dur="1s" begin="0.54s" fill="freeze"/>
     </rect>
@@ -94,10 +94,10 @@
       <animate attributeName="height" from="0" to="10" dur="1s" begin="0.66s" fill="freeze"/>
       <animate attributeName="y" from="94" to="84" dur="1s" begin="0.66s" fill="freeze"/>
     </rect>
-    <rect x="434" y="82" width="16" height="12" fill="#00f5d4" opacity="0.29" rx="1">
+    <rect x="434" y="82" width="16" height="12" fill="#00f5d4" opacity="0.30" rx="1">
       <animate attributeName="height" from="0" to="12" dur="1s" begin="0.69s" fill="freeze"/>
       <animate attributeName="y" from="94" to="82" dur="1s" begin="0.69s" fill="freeze"/>
     </rect>
     <text x="442" y="106" text-anchor="middle" font-family="DM Mono,monospace" font-size="8" fill="#004a3e">23</text>
-  <text x="240" y="124" text-anchor="middle" font-family="DM Mono,monospace" font-size="8" fill="#004a3e">M2Station · UPDATED 2026-12-02 02:53 TWN</text>
+  <text x="240" y="124" text-anchor="middle" font-family="DM Mono,monospace" font-size="8" fill="#004a3e">M2Station · UPDATED 2026-12-03 08:05 TWN</text>
 </svg>

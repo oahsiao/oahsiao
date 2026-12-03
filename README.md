@@ -57,16 +57,16 @@
 > Newest commits across all org repos · click a commit to open the change
 
 <!-- LATEST-CHANGES:START -->
-01. [`M2_ECHO@9a3e156`](https://github.com/M2Station/M2_ECHO/commit/9a3e15644cb9812d88d460e4872339f4eb563f27) — style(vocab): square colour-filled selected nav item · `2026-12-01` · oahsiao
-02. [`M2_ECHO@60c1c60`](https://github.com/M2Station/M2_ECHO/commit/60c1c60f309212a635de815b03d143b519e24546) — feat(asr): optional ASR prompt with live budget gauge and... · `2026-12-01` · oahsiao
-03. [`M2_ECHO@bc5223f`](https://github.com/M2Station/M2_ECHO/commit/bc5223f3b6594547a258e67df783636d92e89dd1) — feat(update): release notes panel, DEV channel and update... · `2026-12-01` · oahsiao
-04. [`M2_PILOT@c08fedf`](https://github.com/M2Station/M2_PILOT/commit/c08fedf0d70b7c87a72b01acc5f6cdf74ee895c9) — add bat status (#64) · `2026-12-01` · harry1419
-05. [`M2_PILOT@9943392`](https://github.com/M2Station/M2_PILOT/commit/99433924088131406c40f14514421c8012a13e2c) — Add CPU prochot feature (#65) · `2026-12-01` · harry1419
-06. [`M2_PILOT@cc6cac5`](https://github.com/M2Station/M2_PILOT/commit/cc6cac50165a2f5a3ce4ae8e2a54332567c36878) — Support QC EDL and 8480 Bootchain flash on Host (#74) · `2026-12-01` · aaaaaayo
-07. [`M2_ECHO@5523e87`](https://github.com/M2Station/M2_ECHO/commit/5523e87f8f338ab012379aba2ca689402a19bcc7) — v0.1.17 · `2026-12-01` · oahsiao
-08. [`M2_PUBLIC_RELEASE@a64a45a`](https://github.com/M2Station/M2_PUBLIC_RELEASE/commit/a64a45a5a878dcb77319bc5afbb78e92a8056cc8) — chore(m2-echo): publish v0.1.17 · `2026-12-01` · oahsiao
-09. [`M2_ECHO@8d410fe`](https://github.com/M2Station/M2_ECHO/commit/8d410fecf764c0d2eeb661a4fcb32beec1bd5553) — feat(hub,auth,vocab): dashboard, SSO-only login and hub f... · `2026-12-01` · oahsiao
-10. [`M2_ECHO@71bc026`](https://github.com/M2Station/M2_ECHO/commit/71bc0266b8c87b6b1c5b846b87d9b529a3e91cf1) — feat(vocab,ui): feed the terminology table to the LLM and... · `2026-12-01` · oahsiao
+01. [`M2_ECHO@69dcd8d`](https://github.com/M2Station/M2_ECHO/commit/69dcd8d12c6151d0c7f384e90c63acc3074c32be) — feat(review,terms): add transcript review and ASR model t... · `2026-12-02` · oahsiao
+02. [`M2_ECHO@836b7f0`](https://github.com/M2Station/M2_ECHO/commit/836b7f000f2497dcbba8b23095c47d55fc3550ca) — fix(vocab): count hits from raw ASR evidence and flush at... · `2026-12-02` · oahsiao
+03. [`M2_WHISPERX@c18d2a4`](https://github.com/M2Station/M2_WHISPERX/commit/c18d2a418d8286b475c01fe01a17fe844a4210d1) — Initial Version · `2026-12-02` · oahsiao
+04. [`M2_ECHO@8c2354e`](https://github.com/M2Station/M2_ECHO/commit/8c2354e1d6a292adef657c1630c804e0f0c22d31) — feat(release-web): add an SSO feedback board with admin t... · `2026-12-02` · oahsiao
+05. [`M2_ECHO@e467c51`](https://github.com/M2Station/M2_ECHO/commit/e467c512b0680182b5d5937ac29585394177be26) — fix(hub): keep the SQLite database inside the deployment ... · `2026-12-02` · oahsiao
+06. [`M2_ECHO@896a665`](https://github.com/M2Station/M2_ECHO/commit/896a665ae986033d0b0c5ff6dfabf119215580e3) — feat(vocab,ui): term card, resizable centre and resilient... · `2026-12-02` · oahsiao
+07. [`M2_MSAGUI@26dcb43`](https://github.com/M2Station/M2_MSAGUI/commit/26dcb43589fef7c6c9966ac7ab01d426f4a1353d) — LogLimit Compare: drop "Log" from report names; single-so... · `2026-12-02` · UncleRyanR
+08. [`M2_WIKI@4e53d33`](https://github.com/M2Station/M2_WIKI/commit/4e53d33af1b60601dd3d9adc7bf834ebb006ee02) — Document case study on Core Isolation firmware protection · `2026-12-02` · asuka-wu
+09. [`M2_WHISPERX@8f9d793`](https://github.com/M2Station/M2_WHISPERX/commit/8f9d79303a4148ea718f0f53f43e4925afca322d) — Initial commit · `2026-12-02` · oahsiao
+10. [`M2_ECHO@88e45d9`](https://github.com/M2Station/M2_ECHO/commit/88e45d98eea65d3b50ec81979ac560ad3df56d10) — feat(vocab,hub): sync aliases and hit rates, drop rules a... · `2026-12-02` · oahsiao
 <!-- LATEST-CHANGES:END -->
 
 ---
