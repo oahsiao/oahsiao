@@ -1,94 +1,94 @@
 {
-  "updated": "2026-12-03 08:05 TWN",
+  "updated": "2026-12-04 10:57 TWN",
   "latestChanges": [
     {
-      "date": 1796227017000,
-      "committedDate": "2026-12-02T15:56:57Z",
-      "header": "feat(review,terms): add transcript review and ASR model tracking (#19)",
+      "date": 1796349434000,
+      "committedDate": "2026-12-04T01:57:14Z",
+      "header": "Fixed it. (#76)",
+      "repo": "M2_PILOT",
+      "url": "https://github.com/M2Station/M2_PILOT/commit/c0dd18156288851a9cdb2993d8d75c2cb91eb8a8",
+      "sha": "c0dd181",
+      "login": "Jiannhaur"
+    },
+    {
+      "date": 1796310212000,
+      "committedDate": "2026-12-03T15:03:32Z",
+      "header": "feat(transcript,archive): add Ctrl+F search and a three-way save prompt (#21)",
       "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/69dcd8d12c6151d0c7f384e90c63acc3074c32be",
-      "sha": "69dcd8d",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/208cd75282f1df6e919e72844a64865c75758c8f",
+      "sha": "208cd75",
       "login": "oahsiao"
     },
     {
-      "date": 1796211882000,
-      "committedDate": "2026-12-02T11:44:42Z",
-      "header": "fix(vocab): count hits from raw ASR evidence and flush atomically",
+      "date": 1796282716000,
+      "committedDate": "2026-12-03T07:25:16Z",
+      "header": "v0.1.18",
       "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/836b7f000f2497dcbba8b23095c47d55fc3550ca",
-      "sha": "836b7f0",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/e3a368f48813f51ccb3c8bd8c54ef0a1cabf6e8a",
+      "sha": "e3a368f",
       "login": "oahsiao"
     },
     {
-      "date": 1796211877000,
-      "committedDate": "2026-12-02T11:44:37Z",
-      "header": "Initial Version",
+      "date": 1796282663000,
+      "committedDate": "2026-12-03T07:24:23Z",
+      "header": "chore(m2-echo): publish v0.1.18",
+      "repo": "M2_PUBLIC_RELEASE",
+      "url": "https://github.com/M2Station/M2_PUBLIC_RELEASE/commit/47ea06fc7e84a558ff0e440df77031d4ad85abfb",
+      "sha": "47ea06f",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1796281795000,
+      "committedDate": "2026-12-03T07:09:55Z",
+      "header": "docs(release): add the Teams mute follow to the 0.1.18 notes",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/0859b38bdc58d3a26a851b268d68e5eed3f67f57",
+      "sha": "0859b38",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1796281757000,
+      "committedDate": "2026-12-03T07:09:17Z",
+      "header": "chore(release): write the 0.1.18 release notes",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/caea9f21f81db39f1e08db34c881236cb95b3d68",
+      "sha": "caea9f2",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1796281753000,
+      "committedDate": "2026-12-03T07:09:13Z",
+      "header": "feat(teams,review): follow the Teams mute button and apply review results",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/2b0f57126c889fa3de06bfbff3bd0d636f936f0e",
+      "sha": "2b0f571",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1796267024000,
+      "committedDate": "2026-12-03T03:03:44Z",
+      "header": "fix(device): probe CUDA with a real op before trusting torch.cuda.is_available",
       "repo": "M2_WHISPERX",
-      "url": "https://github.com/M2Station/M2_WHISPERX/commit/c18d2a418d8286b475c01fe01a17fe844a4210d1",
-      "sha": "c18d2a4",
+      "url": "https://github.com/M2Station/M2_WHISPERX/commit/134b3b614d6612636ddd3bd6ccb92bd044a8ac6b",
+      "sha": "134b3b6",
       "login": "oahsiao"
     },
     {
-      "date": 1796211860000,
-      "committedDate": "2026-12-02T11:44:20Z",
-      "header": "feat(release-web): add an SSO feedback board with admin triage",
+      "date": 1796266902000,
+      "committedDate": "2026-12-03T03:01:42Z",
+      "header": "feat(review,ui): maximise panel and default the save prompt to review (#20)",
       "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/8c2354e1d6a292adef657c1630c804e0f0c22d31",
-      "sha": "8c2354e",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/a720deca54abee07be536044cad200eea0dc2b5a",
+      "sha": "a720dec",
       "login": "oahsiao"
     },
     {
-      "date": 1796209263000,
-      "committedDate": "2026-12-02T11:01:03Z",
-      "header": "fix(hub): keep the SQLite database inside the deployment folder",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/e467c512b0680182b5d5937ac29585394177be26",
-      "sha": "e467c51",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1796209249000,
-      "committedDate": "2026-12-02T11:00:49Z",
-      "header": "feat(vocab,ui): term card, resizable centre and resilient streams",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/896a665ae986033d0b0c5ff6dfabf119215580e3",
-      "sha": "896a665",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1796206759000,
-      "committedDate": "2026-12-02T10:19:19Z",
-      "header": "LogLimit Compare: drop \"Log\" from report names; single-source runs become Limit Summary",
-      "repo": "M2_MSAGUI",
-      "url": "https://github.com/M2Station/M2_MSAGUI/commit/26dcb43589fef7c6c9966ac7ab01d426f4a1353d",
-      "sha": "26dcb43",
-      "login": "UncleRyanR"
-    },
-    {
-      "date": 1796206585000,
-      "committedDate": "2026-12-02T10:16:25Z",
-      "header": "Document case study on Core Isolation firmware protection",
-      "repo": "M2_WIKI",
-      "url": "https://github.com/M2Station/M2_WIKI/commit/4e53d33af1b60601dd3d9adc7bf834ebb006ee02",
-      "sha": "4e53d33",
-      "login": "asuka-wu"
-    },
-    {
-      "date": 1796205565000,
-      "committedDate": "2026-12-02T09:59:25Z",
-      "header": "Initial commit",
+      "date": 1796266733000,
+      "committedDate": "2026-12-03T02:58:53Z",
+      "header": "fix(device): auto-detect supported compute type instead of hardcoding float16",
       "repo": "M2_WHISPERX",
-      "url": "https://github.com/M2Station/M2_WHISPERX/commit/8f9d79303a4148ea718f0f53f43e4925afca322d",
-      "sha": "8f9d793",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1796203999000,
-      "committedDate": "2026-12-02T09:33:19Z",
-      "header": "feat(vocab,hub): sync aliases and hit rates, drop rules and suggestions (#18)",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/88e45d98eea65d3b50ec81979ac560ad3df56d10",
-      "sha": "88e45d9",
+      "url": "https://github.com/M2Station/M2_WHISPERX/commit/dfb14af1c2b41320f31231aeb6ffe2da6a15828d",
+      "sha": "dfb14af",
       "login": "oahsiao"
     }
   ]
