@@ -57,16 +57,16 @@
 > Newest commits across all org repos · click a commit to open the change
 
 <!-- LATEST-CHANGES:START -->
-01. [`M2_PILOT@c0dd181`](https://github.com/M2Station/M2_PILOT/commit/c0dd18156288851a9cdb2993d8d75c2cb91eb8a8) — Fixed it. (#76) · `2026-12-04` · Jiannhaur
-02. [`M2_ECHO@208cd75`](https://github.com/M2Station/M2_ECHO/commit/208cd75282f1df6e919e72844a64865c75758c8f) — feat(transcript,archive): add Ctrl+F search and a three-w... · `2026-12-03` · oahsiao
-03. [`M2_ECHO@e3a368f`](https://github.com/M2Station/M2_ECHO/commit/e3a368f48813f51ccb3c8bd8c54ef0a1cabf6e8a) — v0.1.18 · `2026-12-03` · oahsiao
-04. [`M2_PUBLIC_RELEASE@47ea06f`](https://github.com/M2Station/M2_PUBLIC_RELEASE/commit/47ea06fc7e84a558ff0e440df77031d4ad85abfb) — chore(m2-echo): publish v0.1.18 · `2026-12-03` · oahsiao
-05. [`M2_ECHO@0859b38`](https://github.com/M2Station/M2_ECHO/commit/0859b38bdc58d3a26a851b268d68e5eed3f67f57) — docs(release): add the Teams mute follow to the 0.1.18 notes · `2026-12-03` · oahsiao
-06. [`M2_ECHO@caea9f2`](https://github.com/M2Station/M2_ECHO/commit/caea9f21f81db39f1e08db34c881236cb95b3d68) — chore(release): write the 0.1.18 release notes · `2026-12-03` · oahsiao
-07. [`M2_ECHO@2b0f571`](https://github.com/M2Station/M2_ECHO/commit/2b0f57126c889fa3de06bfbff3bd0d636f936f0e) — feat(teams,review): follow the Teams mute button and appl... · `2026-12-03` · oahsiao
-08. [`M2_WHISPERX@134b3b6`](https://github.com/M2Station/M2_WHISPERX/commit/134b3b614d6612636ddd3bd6ccb92bd044a8ac6b) — fix(device): probe CUDA with a real op before trusting to... · `2026-12-03` · oahsiao
-09. [`M2_ECHO@a720dec`](https://github.com/M2Station/M2_ECHO/commit/a720deca54abee07be536044cad200eea0dc2b5a) — feat(review,ui): maximise panel and default the save prom... · `2026-12-03` · oahsiao
-10. [`M2_WHISPERX@dfb14af`](https://github.com/M2Station/M2_WHISPERX/commit/dfb14af1c2b41320f31231aeb6ffe2da6a15828d) — fix(device): auto-detect supported compute type instead o... · `2026-12-03` · oahsiao
+01. [`M2_ECHO@717f046`](https://github.com/M2Station/M2_ECHO/commit/717f0467bdf13aaa4f64c9943b78353c23c36a6d) — fix(archive,ui): keep the save prompt on every pending re... · `2026-12-04` · oahsiao
+02. [`M2_PILOT@f292ce7`](https://github.com/M2Station/M2_PILOT/commit/f292ce7c9c739bfe46fd7faea7e697ef092cebb5) — Add End-to-End KDCom/KDNet Debugging Workflow (#77) · `2026-12-04` · Jiannhaur
+03. [`.github@0bcfbfb`](https://github.com/M2Station/.github/commit/0bcfbfba7b3fe5c7c02a840d727135a6b6ab55ec) — chore: sync latest changes [skip ci] · `2026-12-04` · github-actions[bot]
+04. [`M2_PILOT@c0dd181`](https://github.com/M2Station/M2_PILOT/commit/c0dd18156288851a9cdb2993d8d75c2cb91eb8a8) — Fixed it. (#76) · `2026-12-04` · Jiannhaur
+05. [`M2_ECHO@208cd75`](https://github.com/M2Station/M2_ECHO/commit/208cd75282f1df6e919e72844a64865c75758c8f) — feat(transcript,archive): add Ctrl+F search and a three-w... · `2026-12-03` · oahsiao
+06. [`M2_ECHO@e3a368f`](https://github.com/M2Station/M2_ECHO/commit/e3a368f48813f51ccb3c8bd8c54ef0a1cabf6e8a) — v0.1.18 · `2026-12-03` · oahsiao
+07. [`M2_PUBLIC_RELEASE@47ea06f`](https://github.com/M2Station/M2_PUBLIC_RELEASE/commit/47ea06fc7e84a558ff0e440df77031d4ad85abfb) — chore(m2-echo): publish v0.1.18 · `2026-12-03` · oahsiao
+08. [`M2_ECHO@0859b38`](https://github.com/M2Station/M2_ECHO/commit/0859b38bdc58d3a26a851b268d68e5eed3f67f57) — docs(release): add the Teams mute follow to the 0.1.18 notes · `2026-12-03` · oahsiao
+09. [`M2_ECHO@caea9f2`](https://github.com/M2Station/M2_ECHO/commit/caea9f21f81db39f1e08db34c881236cb95b3d68) — chore(release): write the 0.1.18 release notes · `2026-12-03` · oahsiao
+10. [`M2_ECHO@2b0f571`](https://github.com/M2Station/M2_ECHO/commit/2b0f57126c889fa3de06bfbff3bd0d636f936f0e) — feat(teams,review): follow the Teams mute button and appl... · `2026-12-03` · oahsiao
 <!-- LATEST-CHANGES:END -->
 
 ---

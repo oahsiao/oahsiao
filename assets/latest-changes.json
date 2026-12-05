@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-04 10:57 TWN",
+  "updated": "2026-12-05 18:23 TWN",
   "latestChanges": [
+    {
+      "date": 1796378645000,
+      "committedDate": "2026-12-04T10:04:05Z",
+      "header": "fix(archive,ui): keep the save prompt on every pending recording (#22)",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/717f0467bdf13aaa4f64c9943b78353c23c36a6d",
+      "sha": "717f046",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1796366020000,
+      "committedDate": "2026-12-04T06:33:40Z",
+      "header": "Add End-to-End KDCom/KDNet Debugging Workflow (#77)",
+      "repo": "M2_PILOT",
+      "url": "https://github.com/M2Station/M2_PILOT/commit/f292ce7c9c739bfe46fd7faea7e697ef092cebb5",
+      "sha": "f292ce7",
+      "login": "Jiannhaur"
+    },
+    {
+      "date": 1796354711000,
+      "committedDate": "2026-12-04T03:25:11Z",
+      "header": "chore: sync latest changes [skip ci]",
+      "repo": ".github",
+      "url": "https://github.com/M2Station/.github/commit/0bcfbfba7b3fe5c7c02a840d727135a6b6ab55ec",
+      "sha": "0bcfbfb",
+      "login": "github-actions[bot]"
+    },
     {
       "date": 1796349434000,
       "committedDate": "2026-12-04T01:57:14Z",
@@ -62,33 +89,6 @@
       "repo": "M2_ECHO",
       "url": "https://github.com/M2Station/M2_ECHO/commit/2b0f57126c889fa3de06bfbff3bd0d636f936f0e",
       "sha": "2b0f571",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1796267024000,
-      "committedDate": "2026-12-03T03:03:44Z",
-      "header": "fix(device): probe CUDA with a real op before trusting torch.cuda.is_available",
-      "repo": "M2_WHISPERX",
-      "url": "https://github.com/M2Station/M2_WHISPERX/commit/134b3b614d6612636ddd3bd6ccb92bd044a8ac6b",
-      "sha": "134b3b6",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1796266902000,
-      "committedDate": "2026-12-03T03:01:42Z",
-      "header": "feat(review,ui): maximise panel and default the save prompt to review (#20)",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/a720deca54abee07be536044cad200eea0dc2b5a",
-      "sha": "a720dec",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1796266733000,
-      "committedDate": "2026-12-03T02:58:53Z",
-      "header": "fix(device): auto-detect supported compute type instead of hardcoding float16",
-      "repo": "M2_WHISPERX",
-      "url": "https://github.com/M2Station/M2_WHISPERX/commit/dfb14af1c2b41320f31231aeb6ffe2da6a15828d",
-      "sha": "dfb14af",
       "login": "oahsiao"
     }
   ]
