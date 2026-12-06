@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-05 18:23 TWN",
+  "updated": "2026-12-06 18:03 TWN",
   "latestChanges": [
+    {
+      "date": 1796468358000,
+      "committedDate": "2026-12-05T10:59:18Z",
+      "header": "chore: sync latest changes [skip ci]",
+      "repo": ".github",
+      "url": "https://github.com/M2Station/.github/commit/8dacb31658c0d2baf825cb2c1b1465fbb1ffec3e",
+      "sha": "8dacb31",
+      "login": "github-actions[bot]"
+    },
     {
       "date": 1796378645000,
       "committedDate": "2026-12-04T10:04:05Z",
@@ -80,15 +89,6 @@
       "repo": "M2_ECHO",
       "url": "https://github.com/M2Station/M2_ECHO/commit/caea9f21f81db39f1e08db34c881236cb95b3d68",
       "sha": "caea9f2",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1796281753000,
-      "committedDate": "2026-12-03T07:09:13Z",
-      "header": "feat(teams,review): follow the Teams mute button and apply review results",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/2b0f57126c889fa3de06bfbff3bd0d636f936f0e",
-      "sha": "2b0f571",
       "login": "oahsiao"
     }
   ]
