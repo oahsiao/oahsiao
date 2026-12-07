@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-06 18:03 TWN",
+  "updated": "2026-12-07 19:11 TWN",
   "latestChanges": [
+    {
+      "date": 1796639318000,
+      "committedDate": "2026-12-07T10:28:38Z",
+      "header": "Ignore source_examples and document the real-data sets in ryan_release",
+      "repo": "M2_MSAGUI",
+      "url": "https://github.com/M2Station/M2_MSAGUI/commit/a6b1403b63f31ff0da26074062a6e36ad3cb0fef",
+      "sha": "a6b1403",
+      "login": "UncleRyanR"
+    },
+    {
+      "date": 1796638539000,
+      "committedDate": "2026-12-07T10:15:39Z",
+      "header": "Add ryan_release skill for the MSAGUI release process and ignore release/",
+      "repo": "M2_MSAGUI",
+      "url": "https://github.com/M2Station/M2_MSAGUI/commit/7a8f4bf59c3e5a88877258590e1fee514c6f1a75",
+      "sha": "7a8f4bf",
+      "login": "UncleRyanR"
+    },
+    {
+      "date": 1796631307000,
+      "committedDate": "2026-12-07T08:15:07Z",
+      "header": "Document MSAGUI_v27 and Rev. 2026.1207",
+      "repo": "M2_MSAGUI",
+      "url": "https://github.com/M2Station/M2_MSAGUI/commit/dbd8b64edd83e15e59aee54b322f6a5715bce79a",
+      "sha": "dbd8b64",
+      "login": "UncleRyanR"
+    },
+    {
+      "date": 1796631307000,
+      "committedDate": "2026-12-07T08:15:07Z",
+      "header": "Statistics CSV: keep logs of one DUT that share a TSRID as separate runs",
+      "repo": "M2_MSAGUI",
+      "url": "https://github.com/M2Station/M2_MSAGUI/commit/1c6853bdfdaa15dd783238b70ece0d937f5f3eae",
+      "sha": "1c6853b",
+      "login": "UncleRyanR"
+    },
+    {
+      "date": 1796553626000,
+      "committedDate": "2026-12-06T10:40:26Z",
+      "header": "chore: sync latest changes [skip ci]",
+      "repo": ".github",
+      "url": "https://github.com/M2Station/.github/commit/ea9b1f5b4df6e89d5d39fefe102400a716ba7376",
+      "sha": "ea9b1f5",
+      "login": "github-actions[bot]"
+    },
     {
       "date": 1796468358000,
       "committedDate": "2026-12-05T10:59:18Z",
@@ -45,51 +90,6 @@
       "url": "https://github.com/M2Station/M2_PILOT/commit/c0dd18156288851a9cdb2993d8d75c2cb91eb8a8",
       "sha": "c0dd181",
       "login": "Jiannhaur"
-    },
-    {
-      "date": 1796310212000,
-      "committedDate": "2026-12-03T15:03:32Z",
-      "header": "feat(transcript,archive): add Ctrl+F search and a three-way save prompt (#21)",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/208cd75282f1df6e919e72844a64865c75758c8f",
-      "sha": "208cd75",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1796282716000,
-      "committedDate": "2026-12-03T07:25:16Z",
-      "header": "v0.1.18",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/e3a368f48813f51ccb3c8bd8c54ef0a1cabf6e8a",
-      "sha": "e3a368f",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1796282663000,
-      "committedDate": "2026-12-03T07:24:23Z",
-      "header": "chore(m2-echo): publish v0.1.18",
-      "repo": "M2_PUBLIC_RELEASE",
-      "url": "https://github.com/M2Station/M2_PUBLIC_RELEASE/commit/47ea06fc7e84a558ff0e440df77031d4ad85abfb",
-      "sha": "47ea06f",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1796281795000,
-      "committedDate": "2026-12-03T07:09:55Z",
-      "header": "docs(release): add the Teams mute follow to the 0.1.18 notes",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/0859b38bdc58d3a26a851b268d68e5eed3f67f57",
-      "sha": "0859b38",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1796281757000,
-      "committedDate": "2026-12-03T07:09:17Z",
-      "header": "chore(release): write the 0.1.18 release notes",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/caea9f21f81db39f1e08db34c881236cb95b3d68",
-      "sha": "caea9f2",
-      "login": "oahsiao"
     }
   ]
 }

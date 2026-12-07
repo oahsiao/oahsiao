@@ -57,16 +57,16 @@
 > Newest commits across all org repos · click a commit to open the change
 
 <!-- LATEST-CHANGES:START -->
-01. [`.github@8dacb31`](https://github.com/M2Station/.github/commit/8dacb31658c0d2baf825cb2c1b1465fbb1ffec3e) — chore: sync latest changes [skip ci] · `2026-12-05` · github-actions[bot]
-02. [`M2_ECHO@717f046`](https://github.com/M2Station/M2_ECHO/commit/717f0467bdf13aaa4f64c9943b78353c23c36a6d) — fix(archive,ui): keep the save prompt on every pending re... · `2026-12-04` · oahsiao
-03. [`M2_PILOT@f292ce7`](https://github.com/M2Station/M2_PILOT/commit/f292ce7c9c739bfe46fd7faea7e697ef092cebb5) — Add End-to-End KDCom/KDNet Debugging Workflow (#77) · `2026-12-04` · Jiannhaur
-04. [`.github@0bcfbfb`](https://github.com/M2Station/.github/commit/0bcfbfba7b3fe5c7c02a840d727135a6b6ab55ec) — chore: sync latest changes [skip ci] · `2026-12-04` · github-actions[bot]
-05. [`M2_PILOT@c0dd181`](https://github.com/M2Station/M2_PILOT/commit/c0dd18156288851a9cdb2993d8d75c2cb91eb8a8) — Fixed it. (#76) · `2026-12-04` · Jiannhaur
-06. [`M2_ECHO@208cd75`](https://github.com/M2Station/M2_ECHO/commit/208cd75282f1df6e919e72844a64865c75758c8f) — feat(transcript,archive): add Ctrl+F search and a three-w... · `2026-12-03` · oahsiao
-07. [`M2_ECHO@e3a368f`](https://github.com/M2Station/M2_ECHO/commit/e3a368f48813f51ccb3c8bd8c54ef0a1cabf6e8a) — v0.1.18 · `2026-12-03` · oahsiao
-08. [`M2_PUBLIC_RELEASE@47ea06f`](https://github.com/M2Station/M2_PUBLIC_RELEASE/commit/47ea06fc7e84a558ff0e440df77031d4ad85abfb) — chore(m2-echo): publish v0.1.18 · `2026-12-03` · oahsiao
-09. [`M2_ECHO@0859b38`](https://github.com/M2Station/M2_ECHO/commit/0859b38bdc58d3a26a851b268d68e5eed3f67f57) — docs(release): add the Teams mute follow to the 0.1.18 notes · `2026-12-03` · oahsiao
-10. [`M2_ECHO@caea9f2`](https://github.com/M2Station/M2_ECHO/commit/caea9f21f81db39f1e08db34c881236cb95b3d68) — chore(release): write the 0.1.18 release notes · `2026-12-03` · oahsiao
+01. [`M2_MSAGUI@a6b1403`](https://github.com/M2Station/M2_MSAGUI/commit/a6b1403b63f31ff0da26074062a6e36ad3cb0fef) — Ignore source_examples and document the real-data sets in... · `2026-12-07` · UncleRyanR
+02. [`M2_MSAGUI@7a8f4bf`](https://github.com/M2Station/M2_MSAGUI/commit/7a8f4bf59c3e5a88877258590e1fee514c6f1a75) — Add ryan_release skill for the MSAGUI release process and... · `2026-12-07` · UncleRyanR
+03. [`M2_MSAGUI@dbd8b64`](https://github.com/M2Station/M2_MSAGUI/commit/dbd8b64edd83e15e59aee54b322f6a5715bce79a) — Document MSAGUI_v27 and Rev. 2026.1207 · `2026-12-07` · UncleRyanR
+04. [`M2_MSAGUI@1c6853b`](https://github.com/M2Station/M2_MSAGUI/commit/1c6853bdfdaa15dd783238b70ece0d937f5f3eae) — Statistics CSV: keep logs of one DUT that share a TSRID a... · `2026-12-07` · UncleRyanR
+05. [`.github@ea9b1f5`](https://github.com/M2Station/.github/commit/ea9b1f5b4df6e89d5d39fefe102400a716ba7376) — chore: sync latest changes [skip ci] · `2026-12-06` · github-actions[bot]
+06. [`.github@8dacb31`](https://github.com/M2Station/.github/commit/8dacb31658c0d2baf825cb2c1b1465fbb1ffec3e) — chore: sync latest changes [skip ci] · `2026-12-05` · github-actions[bot]
+07. [`M2_ECHO@717f046`](https://github.com/M2Station/M2_ECHO/commit/717f0467bdf13aaa4f64c9943b78353c23c36a6d) — fix(archive,ui): keep the save prompt on every pending re... · `2026-12-04` · oahsiao
+08. [`M2_PILOT@f292ce7`](https://github.com/M2Station/M2_PILOT/commit/f292ce7c9c739bfe46fd7faea7e697ef092cebb5) — Add End-to-End KDCom/KDNet Debugging Workflow (#77) · `2026-12-04` · Jiannhaur
+09. [`.github@0bcfbfb`](https://github.com/M2Station/.github/commit/0bcfbfba7b3fe5c7c02a840d727135a6b6ab55ec) — chore: sync latest changes [skip ci] · `2026-12-04` · github-actions[bot]
+10. [`M2_PILOT@c0dd181`](https://github.com/M2Station/M2_PILOT/commit/c0dd18156288851a9cdb2993d8d75c2cb91eb8a8) — Fixed it. (#76) · `2026-12-04` · Jiannhaur
 <!-- LATEST-CHANGES:END -->
 
 ---
