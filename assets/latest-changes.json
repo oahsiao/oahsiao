@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-07 19:11 TWN",
+  "updated": "2026-12-08 20:57 TWN",
   "latestChanges": [
+    {
+      "date": 1796728853000,
+      "committedDate": "2026-12-08T11:20:53Z",
+      "header": "docs: align the update and endpoint documentation",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/8fe30d9750052b20b161e835804f5a0bf2cf5c31",
+      "sha": "8fe30d9",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1796728846000,
+      "committedDate": "2026-12-08T11:20:46Z",
+      "header": "feat(update): take updates from the intranet folder only",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/7ef417f1e5a922f69fd1a28b0035e381d7fb861d",
+      "sha": "7ef417f",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1796728838000,
+      "committedDate": "2026-12-08T11:20:38Z",
+      "header": "fix(vocab): remove the external hub address and retire it once",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/c02030f16c8e8846572379308eecfbd639daf8f8",
+      "sha": "c02030f",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1796728830000,
+      "committedDate": "2026-12-08T11:20:30Z",
+      "header": "fix(auth): stop shipping the external SSO address",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/b09edaa6aa8ac2b33f74bc1acfccb346d370cfb0",
+      "sha": "b09edaa",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1796728826000,
+      "committedDate": "2026-12-08T11:20:26Z",
+      "header": "fix(settings): drop the retired local upstream presets",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/a64b6977ce76d12351c5d1a15e2431ccdb4daad4",
+      "sha": "a64b697",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1796644375000,
+      "committedDate": "2026-12-07T11:52:55Z",
+      "header": "chore: sync latest changes [skip ci]",
+      "repo": ".github",
+      "url": "https://github.com/M2Station/.github/commit/e573b70965ed5d40fb1322d0e5fe7f6a346009b1",
+      "sha": "e573b70",
+      "login": "github-actions[bot]"
+    },
     {
       "date": 1796639318000,
       "committedDate": "2026-12-07T10:28:38Z",
@@ -36,60 +90,6 @@
       "url": "https://github.com/M2Station/M2_MSAGUI/commit/1c6853bdfdaa15dd783238b70ece0d937f5f3eae",
       "sha": "1c6853b",
       "login": "UncleRyanR"
-    },
-    {
-      "date": 1796553626000,
-      "committedDate": "2026-12-06T10:40:26Z",
-      "header": "chore: sync latest changes [skip ci]",
-      "repo": ".github",
-      "url": "https://github.com/M2Station/.github/commit/ea9b1f5b4df6e89d5d39fefe102400a716ba7376",
-      "sha": "ea9b1f5",
-      "login": "github-actions[bot]"
-    },
-    {
-      "date": 1796468358000,
-      "committedDate": "2026-12-05T10:59:18Z",
-      "header": "chore: sync latest changes [skip ci]",
-      "repo": ".github",
-      "url": "https://github.com/M2Station/.github/commit/8dacb31658c0d2baf825cb2c1b1465fbb1ffec3e",
-      "sha": "8dacb31",
-      "login": "github-actions[bot]"
-    },
-    {
-      "date": 1796378645000,
-      "committedDate": "2026-12-04T10:04:05Z",
-      "header": "fix(archive,ui): keep the save prompt on every pending recording (#22)",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/717f0467bdf13aaa4f64c9943b78353c23c36a6d",
-      "sha": "717f046",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1796366020000,
-      "committedDate": "2026-12-04T06:33:40Z",
-      "header": "Add End-to-End KDCom/KDNet Debugging Workflow (#77)",
-      "repo": "M2_PILOT",
-      "url": "https://github.com/M2Station/M2_PILOT/commit/f292ce7c9c739bfe46fd7faea7e697ef092cebb5",
-      "sha": "f292ce7",
-      "login": "Jiannhaur"
-    },
-    {
-      "date": 1796354711000,
-      "committedDate": "2026-12-04T03:25:11Z",
-      "header": "chore: sync latest changes [skip ci]",
-      "repo": ".github",
-      "url": "https://github.com/M2Station/.github/commit/0bcfbfba7b3fe5c7c02a840d727135a6b6ab55ec",
-      "sha": "0bcfbfb",
-      "login": "github-actions[bot]"
-    },
-    {
-      "date": 1796349434000,
-      "committedDate": "2026-12-04T01:57:14Z",
-      "header": "Fixed it. (#76)",
-      "repo": "M2_PILOT",
-      "url": "https://github.com/M2Station/M2_PILOT/commit/c0dd18156288851a9cdb2993d8d75c2cb91eb8a8",
-      "sha": "c0dd181",
-      "login": "Jiannhaur"
     }
   ]
 }
