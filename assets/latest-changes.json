@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-08 20:57 TWN",
+  "updated": "2026-12-09 22:29 TWN",
   "latestChanges": [
+    {
+      "date": 1796803477000,
+      "committedDate": "2026-12-09T08:04:37Z",
+      "header": "Update SCPC_V20",
+      "repo": "M2_WIKI",
+      "url": "https://github.com/M2Station/M2_WIKI/commit/8ff28b6586d0b0539ac8aff0d5dea3fd608521ca",
+      "sha": "8ff28b6",
+      "login": "asuka-wu"
+    },
+    {
+      "date": 1796786987000,
+      "committedDate": "2026-12-09T03:29:47Z",
+      "header": "Support NV ACS verification tool (#79)",
+      "repo": "M2_PILOT",
+      "url": "https://github.com/M2Station/M2_PILOT/commit/27cdd3360d9de238ff18e067592958fc500fca67",
+      "sha": "27cdd33",
+      "login": "capohuang"
+    },
+    {
+      "date": 1796786493000,
+      "committedDate": "2026-12-09T03:21:33Z",
+      "header": "Add sync-dut-time tool syncing DUT clock and timezone region from the Host (#78)",
+      "repo": "M2_PILOT",
+      "url": "https://github.com/M2Station/M2_PILOT/commit/244f0f4ee23e8feed645b11e8b98c355879e57f2",
+      "sha": "244f0f4",
+      "login": "weilin0000"
+    },
+    {
+      "date": 1796736688000,
+      "committedDate": "2026-12-08T13:31:28Z",
+      "header": "chore: sync latest changes [skip ci]",
+      "repo": ".github",
+      "url": "https://github.com/M2Station/.github/commit/8103609088dfe22e8e0529129727df4c86f0652e",
+      "sha": "8103609",
+      "login": "github-actions[bot]"
+    },
     {
       "date": 1796728853000,
       "committedDate": "2026-12-08T11:20:53Z",
@@ -54,42 +90,6 @@
       "url": "https://github.com/M2Station/.github/commit/e573b70965ed5d40fb1322d0e5fe7f6a346009b1",
       "sha": "e573b70",
       "login": "github-actions[bot]"
-    },
-    {
-      "date": 1796639318000,
-      "committedDate": "2026-12-07T10:28:38Z",
-      "header": "Ignore source_examples and document the real-data sets in ryan_release",
-      "repo": "M2_MSAGUI",
-      "url": "https://github.com/M2Station/M2_MSAGUI/commit/a6b1403b63f31ff0da26074062a6e36ad3cb0fef",
-      "sha": "a6b1403",
-      "login": "UncleRyanR"
-    },
-    {
-      "date": 1796638539000,
-      "committedDate": "2026-12-07T10:15:39Z",
-      "header": "Add ryan_release skill for the MSAGUI release process and ignore release/",
-      "repo": "M2_MSAGUI",
-      "url": "https://github.com/M2Station/M2_MSAGUI/commit/7a8f4bf59c3e5a88877258590e1fee514c6f1a75",
-      "sha": "7a8f4bf",
-      "login": "UncleRyanR"
-    },
-    {
-      "date": 1796631307000,
-      "committedDate": "2026-12-07T08:15:07Z",
-      "header": "Document MSAGUI_v27 and Rev. 2026.1207",
-      "repo": "M2_MSAGUI",
-      "url": "https://github.com/M2Station/M2_MSAGUI/commit/dbd8b64edd83e15e59aee54b322f6a5715bce79a",
-      "sha": "dbd8b64",
-      "login": "UncleRyanR"
-    },
-    {
-      "date": 1796631307000,
-      "committedDate": "2026-12-07T08:15:07Z",
-      "header": "Statistics CSV: keep logs of one DUT that share a TSRID as separate runs",
-      "repo": "M2_MSAGUI",
-      "url": "https://github.com/M2Station/M2_MSAGUI/commit/1c6853bdfdaa15dd783238b70ece0d937f5f3eae",
-      "sha": "1c6853b",
-      "login": "UncleRyanR"
     }
   ]
 }

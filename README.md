@@ -57,16 +57,16 @@
 > Newest commits across all org repos · click a commit to open the change
 
 <!-- LATEST-CHANGES:START -->
-01. [`M2_ECHO@8fe30d9`](https://github.com/M2Station/M2_ECHO/commit/8fe30d9750052b20b161e835804f5a0bf2cf5c31) — docs: align the update and endpoint documentation · `2026-12-08` · oahsiao
-02. [`M2_ECHO@7ef417f`](https://github.com/M2Station/M2_ECHO/commit/7ef417f1e5a922f69fd1a28b0035e381d7fb861d) — feat(update): take updates from the intranet folder only · `2026-12-08` · oahsiao
-03. [`M2_ECHO@c02030f`](https://github.com/M2Station/M2_ECHO/commit/c02030f16c8e8846572379308eecfbd639daf8f8) — fix(vocab): remove the external hub address and retire it... · `2026-12-08` · oahsiao
-04. [`M2_ECHO@b09edaa`](https://github.com/M2Station/M2_ECHO/commit/b09edaa6aa8ac2b33f74bc1acfccb346d370cfb0) — fix(auth): stop shipping the external SSO address · `2026-12-08` · oahsiao
-05. [`M2_ECHO@a64b697`](https://github.com/M2Station/M2_ECHO/commit/a64b6977ce76d12351c5d1a15e2431ccdb4daad4) — fix(settings): drop the retired local upstream presets · `2026-12-08` · oahsiao
-06. [`.github@e573b70`](https://github.com/M2Station/.github/commit/e573b70965ed5d40fb1322d0e5fe7f6a346009b1) — chore: sync latest changes [skip ci] · `2026-12-07` · github-actions[bot]
-07. [`M2_MSAGUI@a6b1403`](https://github.com/M2Station/M2_MSAGUI/commit/a6b1403b63f31ff0da26074062a6e36ad3cb0fef) — Ignore source_examples and document the real-data sets in... · `2026-12-07` · UncleRyanR
-08. [`M2_MSAGUI@7a8f4bf`](https://github.com/M2Station/M2_MSAGUI/commit/7a8f4bf59c3e5a88877258590e1fee514c6f1a75) — Add ryan_release skill for the MSAGUI release process and... · `2026-12-07` · UncleRyanR
-09. [`M2_MSAGUI@dbd8b64`](https://github.com/M2Station/M2_MSAGUI/commit/dbd8b64edd83e15e59aee54b322f6a5715bce79a) — Document MSAGUI_v27 and Rev. 2026.1207 · `2026-12-07` · UncleRyanR
-10. [`M2_MSAGUI@1c6853b`](https://github.com/M2Station/M2_MSAGUI/commit/1c6853bdfdaa15dd783238b70ece0d937f5f3eae) — Statistics CSV: keep logs of one DUT that share a TSRID a... · `2026-12-07` · UncleRyanR
+01. [`M2_WIKI@8ff28b6`](https://github.com/M2Station/M2_WIKI/commit/8ff28b6586d0b0539ac8aff0d5dea3fd608521ca) — Update SCPC_V20 · `2026-12-09` · asuka-wu
+02. [`M2_PILOT@27cdd33`](https://github.com/M2Station/M2_PILOT/commit/27cdd3360d9de238ff18e067592958fc500fca67) — Support NV ACS verification tool (#79) · `2026-12-09` · capohuang
+03. [`M2_PILOT@244f0f4`](https://github.com/M2Station/M2_PILOT/commit/244f0f4ee23e8feed645b11e8b98c355879e57f2) — Add sync-dut-time tool syncing DUT clock and timezone reg... · `2026-12-09` · weilin0000
+04. [`.github@8103609`](https://github.com/M2Station/.github/commit/8103609088dfe22e8e0529129727df4c86f0652e) — chore: sync latest changes [skip ci] · `2026-12-08` · github-actions[bot]
+05. [`M2_ECHO@8fe30d9`](https://github.com/M2Station/M2_ECHO/commit/8fe30d9750052b20b161e835804f5a0bf2cf5c31) — docs: align the update and endpoint documentation · `2026-12-08` · oahsiao
+06. [`M2_ECHO@7ef417f`](https://github.com/M2Station/M2_ECHO/commit/7ef417f1e5a922f69fd1a28b0035e381d7fb861d) — feat(update): take updates from the intranet folder only · `2026-12-08` · oahsiao
+07. [`M2_ECHO@c02030f`](https://github.com/M2Station/M2_ECHO/commit/c02030f16c8e8846572379308eecfbd639daf8f8) — fix(vocab): remove the external hub address and retire it... · `2026-12-08` · oahsiao
+08. [`M2_ECHO@b09edaa`](https://github.com/M2Station/M2_ECHO/commit/b09edaa6aa8ac2b33f74bc1acfccb346d370cfb0) — fix(auth): stop shipping the external SSO address · `2026-12-08` · oahsiao
+09. [`M2_ECHO@a64b697`](https://github.com/M2Station/M2_ECHO/commit/a64b6977ce76d12351c5d1a15e2431ccdb4daad4) — fix(settings): drop the retired local upstream presets · `2026-12-08` · oahsiao
+10. [`.github@e573b70`](https://github.com/M2Station/.github/commit/e573b70965ed5d40fb1322d0e5fe7f6a346009b1) — chore: sync latest changes [skip ci] · `2026-12-07` · github-actions[bot]
 <!-- LATEST-CHANGES:END -->
 
 ---
