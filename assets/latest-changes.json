@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-09 22:29 TWN",
+  "updated": "2026-12-11 00:34 TWN",
   "latestChanges": [
+    {
+      "date": 1796893125000,
+      "committedDate": "2026-12-10T08:58:45Z",
+      "header": "Update tool count, NVIDIA common settings, and OCD executable discovery (#80)",
+      "repo": "M2_PILOT",
+      "url": "https://github.com/M2Station/M2_PILOT/commit/f78c908983313a9d3f0dd00d8ced4b2f9f117de6",
+      "sha": "f78c908",
+      "login": "capohuang"
+    },
+    {
+      "date": 1796829200000,
+      "committedDate": "2026-12-09T15:13:20Z",
+      "header": "chore: sync latest changes [skip ci]",
+      "repo": ".github",
+      "url": "https://github.com/M2Station/.github/commit/732cd9c79f53e66f536113c793080d8d18e6b8fc",
+      "sha": "732cd9c",
+      "login": "github-actions[bot]"
+    },
     {
       "date": 1796803477000,
       "committedDate": "2026-12-09T08:04:37Z",
@@ -72,24 +90,6 @@
       "url": "https://github.com/M2Station/M2_ECHO/commit/b09edaa6aa8ac2b33f74bc1acfccb346d370cfb0",
       "sha": "b09edaa",
       "login": "oahsiao"
-    },
-    {
-      "date": 1796728826000,
-      "committedDate": "2026-12-08T11:20:26Z",
-      "header": "fix(settings): drop the retired local upstream presets",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/a64b6977ce76d12351c5d1a15e2431ccdb4daad4",
-      "sha": "a64b697",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1796644375000,
-      "committedDate": "2026-12-07T11:52:55Z",
-      "header": "chore: sync latest changes [skip ci]",
-      "repo": ".github",
-      "url": "https://github.com/M2Station/.github/commit/e573b70965ed5d40fb1322d0e5fe7f6a346009b1",
-      "sha": "e573b70",
-      "login": "github-actions[bot]"
     }
   ]
 }
