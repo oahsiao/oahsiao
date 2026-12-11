@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-11 00:34 TWN",
+  "updated": "2026-12-12 01:50 TWN",
   "latestChanges": [
+    {
+      "date": 1796977652000,
+      "committedDate": "2026-12-11T08:27:32Z",
+      "header": "Add SurfDbg/SdfConsole flash SAM tool (#81)",
+      "repo": "M2_PILOT",
+      "url": "https://github.com/M2Station/M2_PILOT/commit/b7031a9fea814550cb7e46c94751e6e9f1674524",
+      "sha": "b7031a9",
+      "login": "Jiannhaur"
+    },
+    {
+      "date": 1796922266000,
+      "committedDate": "2026-12-10T17:04:26Z",
+      "header": "chore: sync latest changes [skip ci]",
+      "repo": ".github",
+      "url": "https://github.com/M2Station/.github/commit/bcd9a53b33289402c44dd289f4240473baa06439",
+      "sha": "bcd9a53",
+      "login": "github-actions[bot]"
+    },
     {
       "date": 1796893125000,
       "committedDate": "2026-12-10T08:58:45Z",
@@ -71,24 +89,6 @@
       "repo": "M2_ECHO",
       "url": "https://github.com/M2Station/M2_ECHO/commit/7ef417f1e5a922f69fd1a28b0035e381d7fb861d",
       "sha": "7ef417f",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1796728838000,
-      "committedDate": "2026-12-08T11:20:38Z",
-      "header": "fix(vocab): remove the external hub address and retire it once",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/c02030f16c8e8846572379308eecfbd639daf8f8",
-      "sha": "c02030f",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1796728830000,
-      "committedDate": "2026-12-08T11:20:30Z",
-      "header": "fix(auth): stop shipping the external SSO address",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/b09edaa6aa8ac2b33f74bc1acfccb346d370cfb0",
-      "sha": "b09edaa",
       "login": "oahsiao"
     }
   ]
