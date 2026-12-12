@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-12 01:50 TWN",
+  "updated": "2026-12-13 00:41 TWN",
   "latestChanges": [
+    {
+      "date": 1797013777000,
+      "committedDate": "2026-12-11T18:29:37Z",
+      "header": "chore: sync latest changes [skip ci]",
+      "repo": ".github",
+      "url": "https://github.com/M2Station/.github/commit/d2e5606ac5a5dac38eeb4e3f796b36851cf476ab",
+      "sha": "d2e5606",
+      "login": "github-actions[bot]"
+    },
     {
       "date": 1796977652000,
       "committedDate": "2026-12-11T08:27:32Z",
@@ -80,15 +89,6 @@
       "repo": "M2_ECHO",
       "url": "https://github.com/M2Station/M2_ECHO/commit/8fe30d9750052b20b161e835804f5a0bf2cf5c31",
       "sha": "8fe30d9",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1796728846000,
-      "committedDate": "2026-12-08T11:20:46Z",
-      "header": "feat(update): take updates from the intranet folder only",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/7ef417f1e5a922f69fd1a28b0035e381d7fb861d",
-      "sha": "7ef417f",
       "login": "oahsiao"
     }
   ]
