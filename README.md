@@ -57,16 +57,16 @@
 > Newest commits across all org repos · click a commit to open the change
 
 <!-- LATEST-CHANGES:START -->
-01. [`.github@ef3b1b2`](https://github.com/M2Station/.github/commit/ef3b1b2b6b4cc38877603b94cdf35b08d35cd914) — chore: sync latest changes [skip ci] · `2026-12-12` · github-actions[bot]
-02. [`.github@d2e5606`](https://github.com/M2Station/.github/commit/d2e5606ac5a5dac38eeb4e3f796b36851cf476ab) — chore: sync latest changes [skip ci] · `2026-12-11` · github-actions[bot]
-03. [`M2_PILOT@b7031a9`](https://github.com/M2Station/M2_PILOT/commit/b7031a9fea814550cb7e46c94751e6e9f1674524) — Add SurfDbg/SdfConsole flash SAM tool (#81) · `2026-12-11` · Jiannhaur
-04. [`.github@bcd9a53`](https://github.com/M2Station/.github/commit/bcd9a53b33289402c44dd289f4240473baa06439) — chore: sync latest changes [skip ci] · `2026-12-10` · github-actions[bot]
-05. [`M2_PILOT@f78c908`](https://github.com/M2Station/M2_PILOT/commit/f78c908983313a9d3f0dd00d8ced4b2f9f117de6) — Update tool count, NVIDIA common settings, and OCD execut... · `2026-12-10` · capohuang
-06. [`.github@732cd9c`](https://github.com/M2Station/.github/commit/732cd9c79f53e66f536113c793080d8d18e6b8fc) — chore: sync latest changes [skip ci] · `2026-12-09` · github-actions[bot]
-07. [`M2_WIKI@8ff28b6`](https://github.com/M2Station/M2_WIKI/commit/8ff28b6586d0b0539ac8aff0d5dea3fd608521ca) — Update SCPC_V20 · `2026-12-09` · asuka-wu
-08. [`M2_PILOT@27cdd33`](https://github.com/M2Station/M2_PILOT/commit/27cdd3360d9de238ff18e067592958fc500fca67) — Support NV ACS verification tool (#79) · `2026-12-09` · capohuang
-09. [`M2_PILOT@244f0f4`](https://github.com/M2Station/M2_PILOT/commit/244f0f4ee23e8feed645b11e8b98c355879e57f2) — Add sync-dut-time tool syncing DUT clock and timezone reg... · `2026-12-09` · weilin0000
-10. [`.github@8103609`](https://github.com/M2Station/.github/commit/8103609088dfe22e8e0529129727df4c86f0652e) — chore: sync latest changes [skip ci] · `2026-12-08` · github-actions[bot]
+01. [`M2_MSAGUI@0330c98`](https://github.com/M2Station/M2_MSAGUI/commit/0330c989f46a6c2643f6d372ecb18324da5d7ef8) — Document the EV/DV LogLimit case in the ryan_release skill · `2026-12-14` · UncleRyanR
+02. [`M2_MSAGUI@6f6f381`](https://github.com/M2Station/M2_MSAGUI/commit/6f6f381b8bcf5de903377dc79b7b5b94b681271c) — Correct the ryan_release mail step for file-only mails · `2026-12-14` · UncleRyanR
+03. [`M2_MSAGUI@43c8f21`](https://github.com/M2Station/M2_MSAGUI/commit/43c8f215667e6f7921731e742073a532954fb544) — Update ryan_release skill after the v28 build · `2026-12-14` · UncleRyanR
+04. [`M2_MSAGUI@b30734b`](https://github.com/M2Station/M2_MSAGUI/commit/b30734b3705ee0b0ffc016a9adffde2026f97dd3) — Document MSAGUI_v28 and Rev. 2026.1214 · `2026-12-14` · UncleRyanR
+05. [`M2_MSAGUI@4879fb2`](https://github.com/M2Station/M2_MSAGUI/commit/4879fb2fa4ebd46518156b59e24a5c4ccb1e78e2) — Fix LogLimit Compare station names for projects with phas... · `2026-12-14` · UncleRyanR
+06. [`.github@75f90e1`](https://github.com/M2Station/.github/commit/75f90e1952bd3c5c2a3baa6d91af8c1a838ef88d) — chore: sync latest changes [skip ci] · `2026-12-13` · github-actions[bot]
+07. [`.github@ef3b1b2`](https://github.com/M2Station/.github/commit/ef3b1b2b6b4cc38877603b94cdf35b08d35cd914) — chore: sync latest changes [skip ci] · `2026-12-12` · github-actions[bot]
+08. [`.github@d2e5606`](https://github.com/M2Station/.github/commit/d2e5606ac5a5dac38eeb4e3f796b36851cf476ab) — chore: sync latest changes [skip ci] · `2026-12-11` · github-actions[bot]
+09. [`M2_PILOT@b7031a9`](https://github.com/M2Station/M2_PILOT/commit/b7031a9fea814550cb7e46c94751e6e9f1674524) — Add SurfDbg/SdfConsole flash SAM tool (#81) · `2026-12-11` · Jiannhaur
+10. [`.github@bcd9a53`](https://github.com/M2Station/.github/commit/bcd9a53b33289402c44dd289f4240473baa06439) — chore: sync latest changes [skip ci] · `2026-12-10` · github-actions[bot]
 <!-- LATEST-CHANGES:END -->
 
 ---

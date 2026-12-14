@@ -2,9 +2,9 @@
   <rect width="480" height="130" fill="#060a0f" rx="8"/>
   <text x="12" y="14" font-family="DM Mono,monospace" font-size="9" fill="#007a6a" letter-spacing="3">// M2STATION · ACTIVE HOURS (TWN UTC+8)</text>
   <line x1="8" y1="22" x2="472" y2="22" stroke="#00f5d4" stroke-width="0.3" opacity="0.3"/>
-  <rect x="20" y="86" width="16" height="8" fill="#00f5d4" opacity="0.26" rx="1">
-      <animate attributeName="height" from="0" to="8" dur="1s" begin="0.00s" fill="freeze"/>
-      <animate attributeName="y" from="94" to="86" dur="1s" begin="0.00s" fill="freeze"/>
+  <rect x="20" y="85" width="16" height="9" fill="#00f5d4" opacity="0.26" rx="1">
+      <animate attributeName="height" from="0" to="9" dur="1s" begin="0.00s" fill="freeze"/>
+      <animate attributeName="y" from="94" to="85" dur="1s" begin="0.00s" fill="freeze"/>
     </rect>
     <text x="28" y="106" text-anchor="middle" font-family="DM Mono,monospace" font-size="8" fill="#004a3e">00</text><rect x="38" y="89" width="16" height="5" fill="#00f5d4" opacity="0.21" rx="1">
       <animate attributeName="height" from="0" to="5" dur="1s" begin="0.03s" fill="freeze"/>
@@ -99,5 +99,5 @@
       <animate attributeName="y" from="94" to="82" dur="1s" begin="0.69s" fill="freeze"/>
     </rect>
     <text x="442" y="106" text-anchor="middle" font-family="DM Mono,monospace" font-size="8" fill="#004a3e">23</text>
-  <text x="240" y="124" text-anchor="middle" font-family="DM Mono,monospace" font-size="8" fill="#004a3e">M2Station · UPDATED 2026-12-13 23:43 TWN</text>
+  <text x="240" y="124" text-anchor="middle" font-family="DM Mono,monospace" font-size="8" fill="#004a3e">M2Station · UPDATED 2026-12-15 01:01 TWN</text>
 </svg>

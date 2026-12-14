@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-13 23:43 TWN",
+  "updated": "2026-12-15 01:01 TWN",
   "latestChanges": [
+    {
+      "date": 1797244007000,
+      "committedDate": "2026-12-14T10:26:47Z",
+      "header": "Document the EV/DV LogLimit case in the ryan_release skill",
+      "repo": "M2_MSAGUI",
+      "url": "https://github.com/M2Station/M2_MSAGUI/commit/0330c989f46a6c2643f6d372ecb18324da5d7ef8",
+      "sha": "0330c98",
+      "login": "UncleRyanR"
+    },
+    {
+      "date": 1797243457000,
+      "committedDate": "2026-12-14T10:17:37Z",
+      "header": "Correct the ryan_release mail step for file-only mails",
+      "repo": "M2_MSAGUI",
+      "url": "https://github.com/M2Station/M2_MSAGUI/commit/6f6f381b8bcf5de903377dc79b7b5b94b681271c",
+      "sha": "6f6f381",
+      "login": "UncleRyanR"
+    },
+    {
+      "date": 1797243321000,
+      "committedDate": "2026-12-14T10:15:21Z",
+      "header": "Update ryan_release skill after the v28 build",
+      "repo": "M2_MSAGUI",
+      "url": "https://github.com/M2Station/M2_MSAGUI/commit/43c8f215667e6f7921731e742073a532954fb544",
+      "sha": "43c8f21",
+      "login": "UncleRyanR"
+    },
+    {
+      "date": 1797243320000,
+      "committedDate": "2026-12-14T10:15:20Z",
+      "header": "Document MSAGUI_v28 and Rev. 2026.1214",
+      "repo": "M2_MSAGUI",
+      "url": "https://github.com/M2Station/M2_MSAGUI/commit/b30734b3705ee0b0ffc016a9adffde2026f97dd3",
+      "sha": "b30734b",
+      "login": "UncleRyanR"
+    },
+    {
+      "date": 1797243320000,
+      "committedDate": "2026-12-14T10:15:20Z",
+      "header": "Fix LogLimit Compare station names for projects with phase words",
+      "repo": "M2_MSAGUI",
+      "url": "https://github.com/M2Station/M2_MSAGUI/commit/4879fb2fa4ebd46518156b59e24a5c4ccb1e78e2",
+      "sha": "4879fb2",
+      "login": "UncleRyanR"
+    },
+    {
+      "date": 1797178964000,
+      "committedDate": "2026-12-13T16:22:44Z",
+      "header": "chore: sync latest changes [skip ci]",
+      "repo": ".github",
+      "url": "https://github.com/M2Station/.github/commit/75f90e1952bd3c5c2a3baa6d91af8c1a838ef88d",
+      "sha": "75f90e1",
+      "login": "github-actions[bot]"
+    },
     {
       "date": 1797095265000,
       "committedDate": "2026-12-12T17:07:45Z",
@@ -35,60 +89,6 @@
       "repo": ".github",
       "url": "https://github.com/M2Station/.github/commit/bcd9a53b33289402c44dd289f4240473baa06439",
       "sha": "bcd9a53",
-      "login": "github-actions[bot]"
-    },
-    {
-      "date": 1796893125000,
-      "committedDate": "2026-12-10T08:58:45Z",
-      "header": "Update tool count, NVIDIA common settings, and OCD executable discovery (#80)",
-      "repo": "M2_PILOT",
-      "url": "https://github.com/M2Station/M2_PILOT/commit/f78c908983313a9d3f0dd00d8ced4b2f9f117de6",
-      "sha": "f78c908",
-      "login": "capohuang"
-    },
-    {
-      "date": 1796829200000,
-      "committedDate": "2026-12-09T15:13:20Z",
-      "header": "chore: sync latest changes [skip ci]",
-      "repo": ".github",
-      "url": "https://github.com/M2Station/.github/commit/732cd9c79f53e66f536113c793080d8d18e6b8fc",
-      "sha": "732cd9c",
-      "login": "github-actions[bot]"
-    },
-    {
-      "date": 1796803477000,
-      "committedDate": "2026-12-09T08:04:37Z",
-      "header": "Update SCPC_V20",
-      "repo": "M2_WIKI",
-      "url": "https://github.com/M2Station/M2_WIKI/commit/8ff28b6586d0b0539ac8aff0d5dea3fd608521ca",
-      "sha": "8ff28b6",
-      "login": "asuka-wu"
-    },
-    {
-      "date": 1796786987000,
-      "committedDate": "2026-12-09T03:29:47Z",
-      "header": "Support NV ACS verification tool (#79)",
-      "repo": "M2_PILOT",
-      "url": "https://github.com/M2Station/M2_PILOT/commit/27cdd3360d9de238ff18e067592958fc500fca67",
-      "sha": "27cdd33",
-      "login": "capohuang"
-    },
-    {
-      "date": 1796786493000,
-      "committedDate": "2026-12-09T03:21:33Z",
-      "header": "Add sync-dut-time tool syncing DUT clock and timezone region from the Host (#78)",
-      "repo": "M2_PILOT",
-      "url": "https://github.com/M2Station/M2_PILOT/commit/244f0f4ee23e8feed645b11e8b98c355879e57f2",
-      "sha": "244f0f4",
-      "login": "weilin0000"
-    },
-    {
-      "date": 1796736688000,
-      "committedDate": "2026-12-08T13:31:28Z",
-      "header": "chore: sync latest changes [skip ci]",
-      "repo": ".github",
-      "url": "https://github.com/M2Station/.github/commit/8103609088dfe22e8e0529129727df4c86f0652e",
-      "sha": "8103609",
       "login": "github-actions[bot]"
     }
   ]
