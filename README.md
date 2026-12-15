@@ -57,16 +57,16 @@
 > Newest commits across all org repos · click a commit to open the change
 
 <!-- LATEST-CHANGES:START -->
-01. [`M2_MSAGUI@0330c98`](https://github.com/M2Station/M2_MSAGUI/commit/0330c989f46a6c2643f6d372ecb18324da5d7ef8) — Document the EV/DV LogLimit case in the ryan_release skill · `2026-12-14` · UncleRyanR
-02. [`M2_MSAGUI@6f6f381`](https://github.com/M2Station/M2_MSAGUI/commit/6f6f381b8bcf5de903377dc79b7b5b94b681271c) — Correct the ryan_release mail step for file-only mails · `2026-12-14` · UncleRyanR
-03. [`M2_MSAGUI@43c8f21`](https://github.com/M2Station/M2_MSAGUI/commit/43c8f215667e6f7921731e742073a532954fb544) — Update ryan_release skill after the v28 build · `2026-12-14` · UncleRyanR
-04. [`M2_MSAGUI@b30734b`](https://github.com/M2Station/M2_MSAGUI/commit/b30734b3705ee0b0ffc016a9adffde2026f97dd3) — Document MSAGUI_v28 and Rev. 2026.1214 · `2026-12-14` · UncleRyanR
-05. [`M2_MSAGUI@4879fb2`](https://github.com/M2Station/M2_MSAGUI/commit/4879fb2fa4ebd46518156b59e24a5c4ccb1e78e2) — Fix LogLimit Compare station names for projects with phas... · `2026-12-14` · UncleRyanR
-06. [`.github@75f90e1`](https://github.com/M2Station/.github/commit/75f90e1952bd3c5c2a3baa6d91af8c1a838ef88d) — chore: sync latest changes [skip ci] · `2026-12-13` · github-actions[bot]
-07. [`.github@ef3b1b2`](https://github.com/M2Station/.github/commit/ef3b1b2b6b4cc38877603b94cdf35b08d35cd914) — chore: sync latest changes [skip ci] · `2026-12-12` · github-actions[bot]
-08. [`.github@d2e5606`](https://github.com/M2Station/.github/commit/d2e5606ac5a5dac38eeb4e3f796b36851cf476ab) — chore: sync latest changes [skip ci] · `2026-12-11` · github-actions[bot]
-09. [`M2_PILOT@b7031a9`](https://github.com/M2Station/M2_PILOT/commit/b7031a9fea814550cb7e46c94751e6e9f1674524) — Add SurfDbg/SdfConsole flash SAM tool (#81) · `2026-12-11` · Jiannhaur
-10. [`.github@bcd9a53`](https://github.com/M2Station/.github/commit/bcd9a53b33289402c44dd289f4240473baa06439) — chore: sync latest changes [skip ci] · `2026-12-10` · github-actions[bot]
+01. [`M2_APEX@7c2725b`](https://github.com/M2Station/M2_APEX/commit/7c2725b68f51c4f9a666d4e83f69f436740babfd) — 0.5.48 · `2026-12-15` · oahsiao
+02. [`M2_PUBLIC_RELEASE@4f6bd83`](https://github.com/M2Station/M2_PUBLIC_RELEASE/commit/4f6bd8310459429970a8940e9cad00a9536ef3ca) — chore(m2-apex): publish v0.5.48 · `2026-12-15` · oahsiao
+03. [`M2_APEX@593be4c`](https://github.com/M2Station/M2_APEX/commit/593be4cf5b857078611b0521de6cd183a0e10028) — perf(diagnostics): retire the M2_P2P_DB cleanup after one... · `2026-12-15` · oahsiao
+04. [`M2_APEX@57a614c`](https://github.com/M2Station/M2_APEX/commit/57a614c4b75f9eac82d759609d08b0f9a58da04f) — feat(ui): make destructive confirmations default to cancel · `2026-12-15` · oahsiao
+05. [`M2_APEX@858674d`](https://github.com/M2Station/M2_APEX/commit/858674deb12225d040a219425867609fa93c4f51) — fix(settings): explain an empty rail search and list ever... · `2026-12-15` · oahsiao
+06. [`M2_APEX@5254721`](https://github.com/M2Station/M2_APEX/commit/5254721c71f177a5eb4fe540a6fa201db9a63de1) — perf(diagnostics): stop rewriting activity.state while idle · `2026-12-15` · oahsiao
+07. [`M2_APEX@8b6fe60`](https://github.com/M2Station/M2_APEX/commit/8b6fe60189aeed367605db7408f279634dd4a879) — perf(commander): score a filter once per keystroke · `2026-12-15` · oahsiao
+08. [`M2_ECHO@9518c52`](https://github.com/M2Station/M2_ECHO/commit/9518c525f89004a002e9e4a0b979b7bfa19a8cb2) — feat(decision): add the Pega-Decision structured model se... · `2026-12-15` · oahsiao
+09. [`M2_ECHO@ba041d9`](https://github.com/M2Station/M2_ECHO/commit/ba041d9e6877c10e40314a192b7b3b9e5d982230) — fix(update): give up and warn once when the update server... · `2026-12-15` · oahsiao
+10. [`M2_ECHO@ab81660`](https://github.com/M2Station/M2_ECHO/commit/ab816603417132c9ae5c8fddb516998eb895a300) — docs(release): document the intranet-only release flow · `2026-12-15` · oahsiao
 <!-- LATEST-CHANGES:END -->
 
 ---
