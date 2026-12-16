@@ -1,6 +1,69 @@
 {
-  "updated": "2026-12-16 05:23 TWN",
+  "updated": "2026-12-16 21:17 TWN",
   "latestChanges": [
+    {
+      "date": 1797419445000,
+      "committedDate": "2026-12-16T11:10:45Z",
+      "header": "docs(workflow): add the pipeline workflow rebuilt from the design slide",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/7923b988962cd03b9ccca9caf16acc0c5751a629",
+      "sha": "7923b98",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1797419331000,
+      "committedDate": "2026-12-16T11:08:51Z",
+      "header": "feat(ui,review): refine typography, grids and batch progress (#26)",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/e7ce812adf541544875ebf17e0a19a110adc8aa2",
+      "sha": "e7ce812",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1797402049000,
+      "committedDate": "2026-12-16T06:20:49Z",
+      "header": "*MICROSOFT_TPM.md",
+      "repo": "M2_WIKI",
+      "url": "https://github.com/M2Station/M2_WIKI/commit/66efb1c17f7c2128c232ace8ec1c6ed4c5180bba",
+      "sha": "66efb1c",
+      "login": "asuka-wu"
+    },
+    {
+      "date": 1797399113000,
+      "committedDate": "2026-12-16T05:31:53Z",
+      "header": "fix(local-mt): ship m2-local-mt.exe in every build and default it on (#25)",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/2b36ae18bb6a80ffc1b2456169b784b415595d01",
+      "sha": "2b36ae1",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1797392135000,
+      "committedDate": "2026-12-16T03:35:35Z",
+      "header": "feat(translation,embedding): add LOCAL 翻譯服務 and 向量模型 tabs (#24)",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/acb017e3cf001fda86eedfac13a9ec818e576fbd",
+      "sha": "acb017e",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1797387707000,
+      "committedDate": "2026-12-16T02:21:47Z",
+      "header": "Update booking demand notice.",
+      "repo": "M2_WIKI",
+      "url": "https://github.com/M2Station/M2_WIKI/commit/8ef9c50af5dd131a85ec4bc511b4895405365324",
+      "sha": "8ef9c50",
+      "login": "VickyLinTW"
+    },
+    {
+      "date": 1797371831000,
+      "committedDate": "2026-12-15T21:57:11Z",
+      "header": "chore: sync latest changes [skip ci]",
+      "repo": ".github",
+      "url": "https://github.com/M2Station/.github/commit/729b3c6dafbf79165df07814c8ad2293d71828cc",
+      "sha": "729b3c6",
+      "login": "github-actions[bot]"
+    },
     {
       "date": 1797337492000,
       "committedDate": "2026-12-15T12:24:52Z",
@@ -26,69 +89,6 @@
       "repo": "M2_APEX",
       "url": "https://github.com/M2Station/M2_APEX/commit/593be4cf5b857078611b0521de6cd183a0e10028",
       "sha": "593be4c",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1797336194000,
-      "committedDate": "2026-12-15T12:03:14Z",
-      "header": "feat(ui): make destructive confirmations default to cancel",
-      "repo": "M2_APEX",
-      "url": "https://github.com/M2Station/M2_APEX/commit/57a614c4b75f9eac82d759609d08b0f9a58da04f",
-      "sha": "57a614c",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1797336178000,
-      "committedDate": "2026-12-15T12:02:58Z",
-      "header": "fix(settings): explain an empty rail search and list every log channel",
-      "repo": "M2_APEX",
-      "url": "https://github.com/M2Station/M2_APEX/commit/858674deb12225d040a219425867609fa93c4f51",
-      "sha": "858674d",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1797332881000,
-      "committedDate": "2026-12-15T11:08:01Z",
-      "header": "perf(diagnostics): stop rewriting activity.state while idle",
-      "repo": "M2_APEX",
-      "url": "https://github.com/M2Station/M2_APEX/commit/5254721c71f177a5eb4fe540a6fa201db9a63de1",
-      "sha": "5254721",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1797332875000,
-      "committedDate": "2026-12-15T11:07:55Z",
-      "header": "perf(commander): score a filter once per keystroke",
-      "repo": "M2_APEX",
-      "url": "https://github.com/M2Station/M2_APEX/commit/8b6fe60189aeed367605db7408f279634dd4a879",
-      "sha": "8b6fe60",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1797331601000,
-      "committedDate": "2026-12-15T10:46:41Z",
-      "header": "feat(decision): add the Pega-Decision structured model settings (#23)",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/9518c525f89004a002e9e4a0b979b7bfa19a8cb2",
-      "sha": "9518c52",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1797327271000,
-      "committedDate": "2026-12-15T09:34:31Z",
-      "header": "fix(update): give up and warn once when the update server is unreachable",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/ba041d9e6877c10e40314a192b7b3b9e5d982230",
-      "sha": "ba041d9",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1797325749000,
-      "committedDate": "2026-12-15T09:09:09Z",
-      "header": "docs(release): document the intranet-only release flow",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/ab816603417132c9ae5c8fddb516998eb895a300",
-      "sha": "ab81660",
       "login": "oahsiao"
     }
   ]
