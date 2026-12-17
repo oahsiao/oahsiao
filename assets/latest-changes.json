@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-16 21:17 TWN",
+  "updated": "2026-12-17 16:12 TWN",
   "latestChanges": [
+    {
+      "date": 1797494502000,
+      "committedDate": "2026-12-17T08:01:42Z",
+      "header": "feat(search): add configurable result priority weights (#157)",
+      "repo": "M2_APEX",
+      "url": "https://github.com/M2Station/M2_APEX/commit/a4047a39a4802c3693a5b420c6f805048be52b82",
+      "sha": "a4047a3",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1797489714000,
+      "committedDate": "2026-12-17T06:41:54Z",
+      "header": "Add QC VIP unlock Host tool (#82)",
+      "repo": "M2_PILOT",
+      "url": "https://github.com/M2Station/M2_PILOT/commit/fc04ad4448d2dc80ef624ee31c304b12f830d0f3",
+      "sha": "fc04ad4",
+      "login": "aaaaaayo"
+    },
+    {
+      "date": 1797428300000,
+      "committedDate": "2026-12-16T13:38:20Z",
+      "header": "chore: sync latest changes [skip ci]",
+      "repo": ".github",
+      "url": "https://github.com/M2Station/.github/commit/4b7c55d61efdfcc46f2b638ea75e29f57728909b",
+      "sha": "4b7c55d",
+      "login": "github-actions[bot]"
+    },
     {
       "date": 1797419445000,
       "committedDate": "2026-12-16T11:10:45Z",
@@ -63,33 +90,6 @@
       "url": "https://github.com/M2Station/.github/commit/729b3c6dafbf79165df07814c8ad2293d71828cc",
       "sha": "729b3c6",
       "login": "github-actions[bot]"
-    },
-    {
-      "date": 1797337492000,
-      "committedDate": "2026-12-15T12:24:52Z",
-      "header": "0.5.48",
-      "repo": "M2_APEX",
-      "url": "https://github.com/M2Station/M2_APEX/commit/7c2725b68f51c4f9a666d4e83f69f436740babfd",
-      "sha": "7c2725b",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1797336872000,
-      "committedDate": "2026-12-15T12:14:32Z",
-      "header": "chore(m2-apex): publish v0.5.48",
-      "repo": "M2_PUBLIC_RELEASE",
-      "url": "https://github.com/M2Station/M2_PUBLIC_RELEASE/commit/4f6bd8310459429970a8940e9cad00a9536ef3ca",
-      "sha": "4f6bd83",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1797336199000,
-      "committedDate": "2026-12-15T12:03:19Z",
-      "header": "perf(diagnostics): retire the M2_P2P_DB cleanup after one pass",
-      "repo": "M2_APEX",
-      "url": "https://github.com/M2Station/M2_APEX/commit/593be4cf5b857078611b0521de6cd183a0e10028",
-      "sha": "593be4c",
-      "login": "oahsiao"
     }
   ]
 }
