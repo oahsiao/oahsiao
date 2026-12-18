@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-17 16:12 TWN",
+  "updated": "2026-12-18 15:53 TWN",
   "latestChanges": [
+    {
+      "date": 1797568904000,
+      "committedDate": "2026-12-18T04:41:44Z",
+      "header": "feat(benchmark,mcp): add ASR benchmark tool and MCP agent bridge (#27)",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/7b76ca1cc9942569a0a7a26a6d576c634c85457f",
+      "sha": "7b76ca1",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1797563987000,
+      "committedDate": "2026-12-18T03:19:47Z",
+      "header": "*SurfaceColorBars",
+      "repo": "M2_WIKI",
+      "url": "https://github.com/M2Station/M2_WIKI/commit/70c43d9083dd9510e52e4fd18e6c7ab3576cc98e",
+      "sha": "70c43d9",
+      "login": "asuka-wu"
+    },
+    {
+      "date": 1797498690000,
+      "committedDate": "2026-12-17T09:11:30Z",
+      "header": "List every reading of a histogram bin in the Distribution report hover",
+      "repo": "M2_MSAGUI",
+      "url": "https://github.com/M2Station/M2_MSAGUI/commit/331dbd058ff5f012c722300c2f48aa55f4321080",
+      "sha": "331dbd0",
+      "login": "UncleRyanR"
+    },
+    {
+      "date": 1797496962000,
+      "committedDate": "2026-12-17T08:42:42Z",
+      "header": "Force Variability charts for items with no MSA study design",
+      "repo": "M2_MSAGUI",
+      "url": "https://github.com/M2Station/M2_MSAGUI/commit/f50451182483de0172c4075d5850a696a25d6486",
+      "sha": "f504511",
+      "login": "UncleRyanR"
+    },
+    {
+      "date": 1797496900000,
+      "committedDate": "2026-12-17T08:41:40Z",
+      "header": "chore: sync latest changes [skip ci]",
+      "repo": ".github",
+      "url": "https://github.com/M2Station/.github/commit/d78a4fc43d6c8669a5f1e8e15b93e974164efbb0",
+      "sha": "d78a4fc",
+      "login": "github-actions[bot]"
+    },
     {
       "date": 1797494502000,
       "committedDate": "2026-12-17T08:01:42Z",
@@ -45,51 +90,6 @@
       "url": "https://github.com/M2Station/M2_ECHO/commit/e7ce812adf541544875ebf17e0a19a110adc8aa2",
       "sha": "e7ce812",
       "login": "oahsiao"
-    },
-    {
-      "date": 1797402049000,
-      "committedDate": "2026-12-16T06:20:49Z",
-      "header": "*MICROSOFT_TPM.md",
-      "repo": "M2_WIKI",
-      "url": "https://github.com/M2Station/M2_WIKI/commit/66efb1c17f7c2128c232ace8ec1c6ed4c5180bba",
-      "sha": "66efb1c",
-      "login": "asuka-wu"
-    },
-    {
-      "date": 1797399113000,
-      "committedDate": "2026-12-16T05:31:53Z",
-      "header": "fix(local-mt): ship m2-local-mt.exe in every build and default it on (#25)",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/2b36ae18bb6a80ffc1b2456169b784b415595d01",
-      "sha": "2b36ae1",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1797392135000,
-      "committedDate": "2026-12-16T03:35:35Z",
-      "header": "feat(translation,embedding): add LOCAL 翻譯服務 and 向量模型 tabs (#24)",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/acb017e3cf001fda86eedfac13a9ec818e576fbd",
-      "sha": "acb017e",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1797387707000,
-      "committedDate": "2026-12-16T02:21:47Z",
-      "header": "Update booking demand notice.",
-      "repo": "M2_WIKI",
-      "url": "https://github.com/M2Station/M2_WIKI/commit/8ef9c50af5dd131a85ec4bc511b4895405365324",
-      "sha": "8ef9c50",
-      "login": "VickyLinTW"
-    },
-    {
-      "date": 1797371831000,
-      "committedDate": "2026-12-15T21:57:11Z",
-      "header": "chore: sync latest changes [skip ci]",
-      "repo": ".github",
-      "url": "https://github.com/M2Station/.github/commit/729b3c6dafbf79165df07814c8ad2293d71828cc",
-      "sha": "729b3c6",
-      "login": "github-actions[bot]"
     }
   ]
 }
