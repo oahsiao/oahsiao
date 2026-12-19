@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-18 15:53 TWN",
+  "updated": "2026-12-19 15:36 TWN",
   "latestChanges": [
+    {
+      "date": 1797589383000,
+      "committedDate": "2026-12-18T10:23:03Z",
+      "header": "fix(tools): make the workers A/B tool's verdict trustworthy",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/f9f332faaeebd0b4aa406d948497b43ae6fa64c5",
+      "sha": "f9f332f",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1797589380000,
+      "committedDate": "2026-12-18T10:23:00Z",
+      "header": "fix(benchmark): show the worker count next to every latency figure",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/f6dca508287591378abb729425bb6fe1701c5d6e",
+      "sha": "f6dca50",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1797586702000,
+      "committedDate": "2026-12-18T09:38:22Z",
+      "header": "feat(benchmark): default to 8 parallel files and offer 16",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/095e3b7f47c1f4a3f2cae8545fbe1426d56409cb",
+      "sha": "095e3b7",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1797582949000,
+      "committedDate": "2026-12-18T08:35:49Z",
+      "header": "chore: sync latest changes [skip ci]",
+      "repo": ".github",
+      "url": "https://github.com/M2Station/.github/commit/59bc1bb2a80bd0210d6e81ffbea9452a47cb59c1",
+      "sha": "59bc1bb",
+      "login": "github-actions[bot]"
+    },
+    {
+      "date": 1797581372000,
+      "committedDate": "2026-12-18T08:09:32Z",
+      "header": "feat(asr,benchmark): define PRE_ASR/POST_ASR stages and surface their evidence (#28)",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/a7a3614e7fb8d54250a23cc58aa86f8365cd01dd",
+      "sha": "a7a3614",
+      "login": "oahsiao"
+    },
     {
       "date": 1797568904000,
       "committedDate": "2026-12-18T04:41:44Z",
@@ -45,51 +90,6 @@
       "url": "https://github.com/M2Station/.github/commit/d78a4fc43d6c8669a5f1e8e15b93e974164efbb0",
       "sha": "d78a4fc",
       "login": "github-actions[bot]"
-    },
-    {
-      "date": 1797494502000,
-      "committedDate": "2026-12-17T08:01:42Z",
-      "header": "feat(search): add configurable result priority weights (#157)",
-      "repo": "M2_APEX",
-      "url": "https://github.com/M2Station/M2_APEX/commit/a4047a39a4802c3693a5b420c6f805048be52b82",
-      "sha": "a4047a3",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1797489714000,
-      "committedDate": "2026-12-17T06:41:54Z",
-      "header": "Add QC VIP unlock Host tool (#82)",
-      "repo": "M2_PILOT",
-      "url": "https://github.com/M2Station/M2_PILOT/commit/fc04ad4448d2dc80ef624ee31c304b12f830d0f3",
-      "sha": "fc04ad4",
-      "login": "aaaaaayo"
-    },
-    {
-      "date": 1797428300000,
-      "committedDate": "2026-12-16T13:38:20Z",
-      "header": "chore: sync latest changes [skip ci]",
-      "repo": ".github",
-      "url": "https://github.com/M2Station/.github/commit/4b7c55d61efdfcc46f2b638ea75e29f57728909b",
-      "sha": "4b7c55d",
-      "login": "github-actions[bot]"
-    },
-    {
-      "date": 1797419445000,
-      "committedDate": "2026-12-16T11:10:45Z",
-      "header": "docs(workflow): add the pipeline workflow rebuilt from the design slide",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/7923b988962cd03b9ccca9caf16acc0c5751a629",
-      "sha": "7923b98",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1797419331000,
-      "committedDate": "2026-12-16T11:08:51Z",
-      "header": "feat(ui,review): refine typography, grids and batch progress (#26)",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/e7ce812adf541544875ebf17e0a19a110adc8aa2",
-      "sha": "e7ce812",
-      "login": "oahsiao"
     }
   ]
 }

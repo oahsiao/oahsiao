@@ -57,16 +57,16 @@
 > Newest commits across all org repos · click a commit to open the change
 
 <!-- LATEST-CHANGES:START -->
-01. [`M2_ECHO@7b76ca1`](https://github.com/M2Station/M2_ECHO/commit/7b76ca1cc9942569a0a7a26a6d576c634c85457f) — feat(benchmark,mcp): add ASR benchmark tool and MCP agent... · `2026-12-18` · oahsiao
-02. [`M2_WIKI@70c43d9`](https://github.com/M2Station/M2_WIKI/commit/70c43d9083dd9510e52e4fd18e6c7ab3576cc98e) — *SurfaceColorBars · `2026-12-18` · asuka-wu
-03. [`M2_MSAGUI@331dbd0`](https://github.com/M2Station/M2_MSAGUI/commit/331dbd058ff5f012c722300c2f48aa55f4321080) — List every reading of a histogram bin in the Distribution... · `2026-12-17` · UncleRyanR
-04. [`M2_MSAGUI@f504511`](https://github.com/M2Station/M2_MSAGUI/commit/f50451182483de0172c4075d5850a696a25d6486) — Force Variability charts for items with no MSA study design · `2026-12-17` · UncleRyanR
-05. [`.github@d78a4fc`](https://github.com/M2Station/.github/commit/d78a4fc43d6c8669a5f1e8e15b93e974164efbb0) — chore: sync latest changes [skip ci] · `2026-12-17` · github-actions[bot]
-06. [`M2_APEX@a4047a3`](https://github.com/M2Station/M2_APEX/commit/a4047a39a4802c3693a5b420c6f805048be52b82) — feat(search): add configurable result priority weights (#... · `2026-12-17` · oahsiao
-07. [`M2_PILOT@fc04ad4`](https://github.com/M2Station/M2_PILOT/commit/fc04ad4448d2dc80ef624ee31c304b12f830d0f3) — Add QC VIP unlock Host tool (#82) · `2026-12-17` · aaaaaayo
-08. [`.github@4b7c55d`](https://github.com/M2Station/.github/commit/4b7c55d61efdfcc46f2b638ea75e29f57728909b) — chore: sync latest changes [skip ci] · `2026-12-16` · github-actions[bot]
-09. [`M2_ECHO@7923b98`](https://github.com/M2Station/M2_ECHO/commit/7923b988962cd03b9ccca9caf16acc0c5751a629) — docs(workflow): add the pipeline workflow rebuilt from th... · `2026-12-16` · oahsiao
-10. [`M2_ECHO@e7ce812`](https://github.com/M2Station/M2_ECHO/commit/e7ce812adf541544875ebf17e0a19a110adc8aa2) — feat(ui,review): refine typography, grids and batch progr... · `2026-12-16` · oahsiao
+01. [`M2_ECHO@f9f332f`](https://github.com/M2Station/M2_ECHO/commit/f9f332faaeebd0b4aa406d948497b43ae6fa64c5) — fix(tools): make the workers A/B tool's verdict trustworthy · `2026-12-18` · oahsiao
+02. [`M2_ECHO@f6dca50`](https://github.com/M2Station/M2_ECHO/commit/f6dca508287591378abb729425bb6fe1701c5d6e) — fix(benchmark): show the worker count next to every laten... · `2026-12-18` · oahsiao
+03. [`M2_ECHO@095e3b7`](https://github.com/M2Station/M2_ECHO/commit/095e3b7f47c1f4a3f2cae8545fbe1426d56409cb) — feat(benchmark): default to 8 parallel files and offer 16 · `2026-12-18` · oahsiao
+04. [`.github@59bc1bb`](https://github.com/M2Station/.github/commit/59bc1bb2a80bd0210d6e81ffbea9452a47cb59c1) — chore: sync latest changes [skip ci] · `2026-12-18` · github-actions[bot]
+05. [`M2_ECHO@a7a3614`](https://github.com/M2Station/M2_ECHO/commit/a7a3614e7fb8d54250a23cc58aa86f8365cd01dd) — feat(asr,benchmark): define PRE_ASR/POST_ASR stages and s... · `2026-12-18` · oahsiao
+06. [`M2_ECHO@7b76ca1`](https://github.com/M2Station/M2_ECHO/commit/7b76ca1cc9942569a0a7a26a6d576c634c85457f) — feat(benchmark,mcp): add ASR benchmark tool and MCP agent... · `2026-12-18` · oahsiao
+07. [`M2_WIKI@70c43d9`](https://github.com/M2Station/M2_WIKI/commit/70c43d9083dd9510e52e4fd18e6c7ab3576cc98e) — *SurfaceColorBars · `2026-12-18` · asuka-wu
+08. [`M2_MSAGUI@331dbd0`](https://github.com/M2Station/M2_MSAGUI/commit/331dbd058ff5f012c722300c2f48aa55f4321080) — List every reading of a histogram bin in the Distribution... · `2026-12-17` · UncleRyanR
+09. [`M2_MSAGUI@f504511`](https://github.com/M2Station/M2_MSAGUI/commit/f50451182483de0172c4075d5850a696a25d6486) — Force Variability charts for items with no MSA study design · `2026-12-17` · UncleRyanR
+10. [`.github@d78a4fc`](https://github.com/M2Station/.github/commit/d78a4fc43d6c8669a5f1e8e15b93e974164efbb0) — chore: sync latest changes [skip ci] · `2026-12-17` · github-actions[bot]
 <!-- LATEST-CHANGES:END -->
 
 ---
