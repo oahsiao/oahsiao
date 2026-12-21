@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-20 15:45 TWN",
+  "updated": "2026-12-21 16:35 TWN",
   "latestChanges": [
+    {
+      "date": 1797837945000,
+      "committedDate": "2026-12-21T07:25:45Z",
+      "header": "feat(asr,benchmark): lock the meeting language, report the real request (#29)",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/0266458b6a64b80ffd9da54ade95b2d27d6128fb",
+      "sha": "0266458",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1797755541000,
+      "committedDate": "2026-12-20T08:32:21Z",
+      "header": "chore: sync latest changes [skip ci]",
+      "repo": ".github",
+      "url": "https://github.com/M2Station/.github/commit/33c463ef1ccf5ffa1e7a409e3ee66f3440c79c3f",
+      "sha": "33c463e",
+      "login": "github-actions[bot]"
+    },
     {
       "date": 1797668231000,
       "committedDate": "2026-12-19T08:17:11Z",
@@ -72,24 +90,6 @@
       "url": "https://github.com/M2Station/M2_WIKI/commit/70c43d9083dd9510e52e4fd18e6c7ab3576cc98e",
       "sha": "70c43d9",
       "login": "asuka-wu"
-    },
-    {
-      "date": 1797498690000,
-      "committedDate": "2026-12-17T09:11:30Z",
-      "header": "List every reading of a histogram bin in the Distribution report hover",
-      "repo": "M2_MSAGUI",
-      "url": "https://github.com/M2Station/M2_MSAGUI/commit/331dbd058ff5f012c722300c2f48aa55f4321080",
-      "sha": "331dbd0",
-      "login": "UncleRyanR"
-    },
-    {
-      "date": 1797496962000,
-      "committedDate": "2026-12-17T08:42:42Z",
-      "header": "Force Variability charts for items with no MSA study design",
-      "repo": "M2_MSAGUI",
-      "url": "https://github.com/M2Station/M2_MSAGUI/commit/f50451182483de0172c4075d5850a696a25d6486",
-      "sha": "f504511",
-      "login": "UncleRyanR"
     }
   ]
 }
