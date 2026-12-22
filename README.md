@@ -57,16 +57,16 @@
 > Newest commits across all org repos · click a commit to open the change
 
 <!-- LATEST-CHANGES:START -->
-01. [`M2_ECHO@0266458`](https://github.com/M2Station/M2_ECHO/commit/0266458b6a64b80ffd9da54ade95b2d27d6128fb) — feat(asr,benchmark): lock the meeting language, report th... · `2026-12-21` · oahsiao
-02. [`.github@33c463e`](https://github.com/M2Station/.github/commit/33c463ef1ccf5ffa1e7a409e3ee66f3440c79c3f) — chore: sync latest changes [skip ci] · `2026-12-20` · github-actions[bot]
-03. [`.github@fe57175`](https://github.com/M2Station/.github/commit/fe57175f40496991bd5f6161fe9e4a69a63d6f9e) — chore: sync latest changes [skip ci] · `2026-12-19` · github-actions[bot]
-04. [`M2_ECHO@f9f332f`](https://github.com/M2Station/M2_ECHO/commit/f9f332faaeebd0b4aa406d948497b43ae6fa64c5) — fix(tools): make the workers A/B tool's verdict trustworthy · `2026-12-18` · oahsiao
-05. [`M2_ECHO@f6dca50`](https://github.com/M2Station/M2_ECHO/commit/f6dca508287591378abb729425bb6fe1701c5d6e) — fix(benchmark): show the worker count next to every laten... · `2026-12-18` · oahsiao
-06. [`M2_ECHO@095e3b7`](https://github.com/M2Station/M2_ECHO/commit/095e3b7f47c1f4a3f2cae8545fbe1426d56409cb) — feat(benchmark): default to 8 parallel files and offer 16 · `2026-12-18` · oahsiao
-07. [`.github@59bc1bb`](https://github.com/M2Station/.github/commit/59bc1bb2a80bd0210d6e81ffbea9452a47cb59c1) — chore: sync latest changes [skip ci] · `2026-12-18` · github-actions[bot]
-08. [`M2_ECHO@a7a3614`](https://github.com/M2Station/M2_ECHO/commit/a7a3614e7fb8d54250a23cc58aa86f8365cd01dd) — feat(asr,benchmark): define PRE_ASR/POST_ASR stages and s... · `2026-12-18` · oahsiao
-09. [`M2_ECHO@7b76ca1`](https://github.com/M2Station/M2_ECHO/commit/7b76ca1cc9942569a0a7a26a6d576c634c85457f) — feat(benchmark,mcp): add ASR benchmark tool and MCP agent... · `2026-12-18` · oahsiao
-10. [`M2_WIKI@70c43d9`](https://github.com/M2Station/M2_WIKI/commit/70c43d9083dd9510e52e4fd18e6c7ab3576cc98e) — *SurfaceColorBars · `2026-12-18` · asuka-wu
+01. [`M2_MSAGUI@3ced600`](https://github.com/M2Station/M2_MSAGUI/commit/3ced6003cc94297489a953aafae032f1e3a17d3b) — Document the All Readings report and single-value bars in... · `2026-12-22` · cin0429
+02. [`M2_MSAGUI@e7dec14`](https://github.com/M2Station/M2_MSAGUI/commit/e7dec146e39eb386d571f04aa7480be0be907e01) — Draw readings with a single value as one bar centered on ... · `2026-12-22` · cin0429
+03. [`M2_MSAGUI@43eaad2`](https://github.com/M2Station/M2_MSAGUI/commit/43eaad2a6635504996f342b06f104e226c91c5f9) — Add the All Readings report option to MSA_Release / MSA_D... · `2026-12-22` · cin0429
+04. [`M2_ECHO@cf73e62`](https://github.com/M2Station/M2_ECHO/commit/cf73e62f18195773650a89a774ca8ee82234c125) — docs(hub): correct the two facts the review could falsify · `2026-12-22` · oahsiao
+05. [`M2_ECHO@a759ee9`](https://github.com/M2Station/M2_ECHO/commit/a759ee9bc56b49570982e1987f9c00434bfa66c8) — docs(hub): write down the contract the app needs from the... · `2026-12-22` · oahsiao
+06. [`M2_ECHO@6b0516b`](https://github.com/M2Station/M2_ECHO/commit/6b0516bd56cbbf76cf071399f47e395e862a931a) — fix(vocab): show a pull-only hub as soon as the backend l... · `2026-12-22` · oahsiao
+07. [`M2_ECHO@a2668b6`](https://github.com/M2Station/M2_ECHO/commit/a2668b624693ecdc9993281399466269e0ecc9ce) — fix(vocab): settle the whole upload queue when the hub is... · `2026-12-22` · oahsiao
+08. [`M2_ECHO@306335c`](https://github.com/M2Station/M2_ECHO/commit/306335c31e1b62b3712bebfa00d8689cb5e2b89d) — docs(vocab): say what a pull-only hub does to the upload ... · `2026-12-22` · oahsiao
+09. [`M2_ECHO@f03d302`](https://github.com/M2Station/M2_ECHO/commit/f03d302f9a2e0ba67ed285548eba51ddf558a194) — fix(vocab): stop uploading to a hub that answers 410 Gone · `2026-12-22` · oahsiao
+10. [`M2_ECHO@abd1061`](https://github.com/M2Station/M2_ECHO/commit/abd1061dbb292a4667aa22f14a0db1653511b2ba) — docs(vocab): record the new hub address and the retired one · `2026-12-22` · oahsiao
 <!-- LATEST-CHANGES:END -->
 
 ---

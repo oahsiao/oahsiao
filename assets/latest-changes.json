@@ -1,95 +1,95 @@
 {
-  "updated": "2026-12-21 16:35 TWN",
+  "updated": "2026-12-22 16:37 TWN",
   "latestChanges": [
     {
-      "date": 1797837945000,
-      "committedDate": "2026-12-21T07:25:45Z",
-      "header": "feat(asr,benchmark): lock the meeting language, report the real request (#29)",
+      "date": 1797928162000,
+      "committedDate": "2026-12-22T08:29:22Z",
+      "header": "Document the All Readings report and single-value bars in MSAGUI_v29",
+      "repo": "M2_MSAGUI",
+      "url": "https://github.com/M2Station/M2_MSAGUI/commit/3ced6003cc94297489a953aafae032f1e3a17d3b",
+      "sha": "3ced600",
+      "login": "cin0429"
+    },
+    {
+      "date": 1797928160000,
+      "committedDate": "2026-12-22T08:29:20Z",
+      "header": "Draw readings with a single value as one bar centered on the value",
+      "repo": "M2_MSAGUI",
+      "url": "https://github.com/M2Station/M2_MSAGUI/commit/e7dec146e39eb386d571f04aa7480be0be907e01",
+      "sha": "e7dec14",
+      "login": "cin0429"
+    },
+    {
+      "date": 1797928157000,
+      "committedDate": "2026-12-22T08:29:17Z",
+      "header": "Add the All Readings report option to MSA_Release / MSA_Debug",
+      "repo": "M2_MSAGUI",
+      "url": "https://github.com/M2Station/M2_MSAGUI/commit/43eaad2a6635504996f342b06f104e226c91c5f9",
+      "sha": "43eaad2",
+      "login": "cin0429"
+    },
+    {
+      "date": 1797925610000,
+      "committedDate": "2026-12-22T07:46:50Z",
+      "header": "docs(hub): correct the two facts the review could falsify",
       "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/0266458b6a64b80ffd9da54ade95b2d27d6128fb",
-      "sha": "0266458",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/cf73e62f18195773650a89a774ca8ee82234c125",
+      "sha": "cf73e62",
       "login": "oahsiao"
     },
     {
-      "date": 1797755541000,
-      "committedDate": "2026-12-20T08:32:21Z",
-      "header": "chore: sync latest changes [skip ci]",
-      "repo": ".github",
-      "url": "https://github.com/M2Station/.github/commit/33c463ef1ccf5ffa1e7a409e3ee66f3440c79c3f",
-      "sha": "33c463e",
-      "login": "github-actions[bot]"
-    },
-    {
-      "date": 1797668231000,
-      "committedDate": "2026-12-19T08:17:11Z",
-      "header": "chore: sync latest changes [skip ci]",
-      "repo": ".github",
-      "url": "https://github.com/M2Station/.github/commit/fe57175f40496991bd5f6161fe9e4a69a63d6f9e",
-      "sha": "fe57175",
-      "login": "github-actions[bot]"
-    },
-    {
-      "date": 1797589383000,
-      "committedDate": "2026-12-18T10:23:03Z",
-      "header": "fix(tools): make the workers A/B tool's verdict trustworthy",
+      "date": 1797925237000,
+      "committedDate": "2026-12-22T07:40:37Z",
+      "header": "docs(hub): write down the contract the app needs from the hub",
       "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/f9f332faaeebd0b4aa406d948497b43ae6fa64c5",
-      "sha": "f9f332f",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/a759ee9bc56b49570982e1987f9c00434bfa66c8",
+      "sha": "a759ee9",
       "login": "oahsiao"
     },
     {
-      "date": 1797589380000,
-      "committedDate": "2026-12-18T10:23:00Z",
-      "header": "fix(benchmark): show the worker count next to every latency figure",
+      "date": 1797924839000,
+      "committedDate": "2026-12-22T07:33:59Z",
+      "header": "fix(vocab): show a pull-only hub as soon as the backend learns it",
       "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/f6dca508287591378abb729425bb6fe1701c5d6e",
-      "sha": "f6dca50",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/6b0516bd56cbbf76cf071399f47e395e862a931a",
+      "sha": "6b0516b",
       "login": "oahsiao"
     },
     {
-      "date": 1797586702000,
-      "committedDate": "2026-12-18T09:38:22Z",
-      "header": "feat(benchmark): default to 8 parallel files and offer 16",
+      "date": 1797924836000,
+      "committedDate": "2026-12-22T07:33:56Z",
+      "header": "fix(vocab): settle the whole upload queue when the hub is pull-only",
       "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/095e3b7f47c1f4a3f2cae8545fbe1426d56409cb",
-      "sha": "095e3b7",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/a2668b624693ecdc9993281399466269e0ecc9ce",
+      "sha": "a2668b6",
       "login": "oahsiao"
     },
     {
-      "date": 1797582949000,
-      "committedDate": "2026-12-18T08:35:49Z",
-      "header": "chore: sync latest changes [skip ci]",
-      "repo": ".github",
-      "url": "https://github.com/M2Station/.github/commit/59bc1bb2a80bd0210d6e81ffbea9452a47cb59c1",
-      "sha": "59bc1bb",
-      "login": "github-actions[bot]"
-    },
-    {
-      "date": 1797581372000,
-      "committedDate": "2026-12-18T08:09:32Z",
-      "header": "feat(asr,benchmark): define PRE_ASR/POST_ASR stages and surface their evidence (#28)",
+      "date": 1797924309000,
+      "committedDate": "2026-12-22T07:25:09Z",
+      "header": "docs(vocab): say what a pull-only hub does to the upload queue",
       "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/a7a3614e7fb8d54250a23cc58aa86f8365cd01dd",
-      "sha": "a7a3614",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/306335c31e1b62b3712bebfa00d8689cb5e2b89d",
+      "sha": "306335c",
       "login": "oahsiao"
     },
     {
-      "date": 1797568904000,
-      "committedDate": "2026-12-18T04:41:44Z",
-      "header": "feat(benchmark,mcp): add ASR benchmark tool and MCP agent bridge (#27)",
+      "date": 1797924306000,
+      "committedDate": "2026-12-22T07:25:06Z",
+      "header": "fix(vocab): stop uploading to a hub that answers 410 Gone",
       "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/7b76ca1cc9942569a0a7a26a6d576c634c85457f",
-      "sha": "7b76ca1",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/f03d302f9a2e0ba67ed285548eba51ddf558a194",
+      "sha": "f03d302",
       "login": "oahsiao"
     },
     {
-      "date": 1797563987000,
-      "committedDate": "2026-12-18T03:19:47Z",
-      "header": "*SurfaceColorBars",
-      "repo": "M2_WIKI",
-      "url": "https://github.com/M2Station/M2_WIKI/commit/70c43d9083dd9510e52e4fd18e6c7ab3576cc98e",
-      "sha": "70c43d9",
-      "login": "asuka-wu"
+      "date": 1797923175000,
+      "committedDate": "2026-12-22T07:06:15Z",
+      "header": "docs(vocab): record the new hub address and the retired one",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/abd1061dbb292a4667aa22f14a0db1653511b2ba",
+      "sha": "abd1061",
+      "login": "oahsiao"
     }
   ]
 }
