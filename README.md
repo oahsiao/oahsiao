@@ -57,16 +57,16 @@
 > Newest commits across all org repos · click a commit to open the change
 
 <!-- LATEST-CHANGES:START -->
-01. [`M2_MSAGUI@3ced600`](https://github.com/M2Station/M2_MSAGUI/commit/3ced6003cc94297489a953aafae032f1e3a17d3b) — Document the All Readings report and single-value bars in... · `2026-12-22` · cin0429
-02. [`M2_MSAGUI@e7dec14`](https://github.com/M2Station/M2_MSAGUI/commit/e7dec146e39eb386d571f04aa7480be0be907e01) — Draw readings with a single value as one bar centered on ... · `2026-12-22` · cin0429
-03. [`M2_MSAGUI@43eaad2`](https://github.com/M2Station/M2_MSAGUI/commit/43eaad2a6635504996f342b06f104e226c91c5f9) — Add the All Readings report option to MSA_Release / MSA_D... · `2026-12-22` · cin0429
-04. [`M2_ECHO@cf73e62`](https://github.com/M2Station/M2_ECHO/commit/cf73e62f18195773650a89a774ca8ee82234c125) — docs(hub): correct the two facts the review could falsify · `2026-12-22` · oahsiao
-05. [`M2_ECHO@a759ee9`](https://github.com/M2Station/M2_ECHO/commit/a759ee9bc56b49570982e1987f9c00434bfa66c8) — docs(hub): write down the contract the app needs from the... · `2026-12-22` · oahsiao
-06. [`M2_ECHO@6b0516b`](https://github.com/M2Station/M2_ECHO/commit/6b0516bd56cbbf76cf071399f47e395e862a931a) — fix(vocab): show a pull-only hub as soon as the backend l... · `2026-12-22` · oahsiao
-07. [`M2_ECHO@a2668b6`](https://github.com/M2Station/M2_ECHO/commit/a2668b624693ecdc9993281399466269e0ecc9ce) — fix(vocab): settle the whole upload queue when the hub is... · `2026-12-22` · oahsiao
-08. [`M2_ECHO@306335c`](https://github.com/M2Station/M2_ECHO/commit/306335c31e1b62b3712bebfa00d8689cb5e2b89d) — docs(vocab): say what a pull-only hub does to the upload ... · `2026-12-22` · oahsiao
-09. [`M2_ECHO@f03d302`](https://github.com/M2Station/M2_ECHO/commit/f03d302f9a2e0ba67ed285548eba51ddf558a194) — fix(vocab): stop uploading to a hub that answers 410 Gone · `2026-12-22` · oahsiao
-10. [`M2_ECHO@abd1061`](https://github.com/M2Station/M2_ECHO/commit/abd1061dbb292a4667aa22f14a0db1653511b2ba) — docs(vocab): record the new hub address and the retired one · `2026-12-22` · oahsiao
+01. [`M2_MSAGUI@e51ce71`](https://github.com/M2Station/M2_MSAGUI/commit/e51ce71ae53b8e052d7b410e9621cdac8d830fdc) — Document the NotAnalyzed button entry page, chart tab con... · `2026-12-23` · cin0429
+02. [`M2_MSAGUI@13c1931`](https://github.com/M2Station/M2_MSAGUI/commit/13c1931ee2f4b02835c0262c99ea99ac23f098c1) — NotAnalyzedItems: one-row chart header, filled reason but... · `2026-12-23` · cin0429
+03. [`M2_ECHO@ea77b7b`](https://github.com/M2Station/M2_ECHO/commit/ea77b7b5f904fcb393693be2131f76f94f3d6270) — feat(auth,ui,hub): browser SSO device login — one button,... · `2026-12-23` · oahsiao
+04. [`M2_ECHO@90a6db3`](https://github.com/M2Station/M2_ECHO/commit/90a6db3290a35fe9cdab05261d41d653ddc80b3a) — feat(hub,ui,auth): local test loop, explained ASR PROMPT,... · `2026-12-23` · oahsiao
+05. [`M2_MSAGUI@0e28892`](https://github.com/M2Station/M2_MSAGUI/commit/0e28892fbfb42ad59be68f55efcc42b9fb6d1ebc) — Use typing.Tuple for the LogLimit Compare Key alias so th... · `2026-12-23` · cin0429
+06. [`M2_ECHO@9dd64dd`](https://github.com/M2Station/M2_ECHO/commit/9dd64dda144491276e9998b727965f51420df1e8) — feat(update,hub): one configurable update URL and a local... · `2026-12-22` · oahsiao
+07. [`M2_MSAGUI@f3c53b3`](https://github.com/M2Station/M2_MSAGUI/commit/f3c53b3cbe78dd25e3f55f7e8b694f614842496d) — Document the one ZIP, NotAnalyzedItems tabs and folder na... · `2026-12-22` · cin0429
+08. [`M2_MSAGUI@ee8ec25`](https://github.com/M2Station/M2_MSAGUI/commit/ee8ec254e92ab29f7d662f035c945607ebe2b4bc) — Pack MSA into one ZIP and show the NotAnalyzed charts as ... · `2026-12-22` · cin0429
+09. [`M2_MSAGUI@5b0212d`](https://github.com/M2Station/M2_MSAGUI/commit/5b0212d47cc78936f63711809d1a7e464621ab73) — Document the NotAnalyzed chart options and ZIP C in MSAGU... · `2026-12-22` · cin0429
+10. [`M2_MSAGUI@3723877`](https://github.com/M2Station/M2_MSAGUI/commit/372387718613ed6714f22e7aa215b8232ae43b22) — Rename ZIP C to _MSA_Overall.zip and move the NotAnalyzed... · `2026-12-22` · cin0429
 <!-- LATEST-CHANGES:END -->
 
 ---
