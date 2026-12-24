@@ -57,16 +57,16 @@
 > Newest commits across all org repos · click a commit to open the change
 
 <!-- LATEST-CHANGES:START -->
-01. [`M2_MSAGUI@e51ce71`](https://github.com/M2Station/M2_MSAGUI/commit/e51ce71ae53b8e052d7b410e9621cdac8d830fdc) — Document the NotAnalyzed button entry page, chart tab con... · `2026-12-23` · cin0429
-02. [`M2_MSAGUI@13c1931`](https://github.com/M2Station/M2_MSAGUI/commit/13c1931ee2f4b02835c0262c99ea99ac23f098c1) — NotAnalyzedItems: one-row chart header, filled reason but... · `2026-12-23` · cin0429
-03. [`M2_ECHO@ea77b7b`](https://github.com/M2Station/M2_ECHO/commit/ea77b7b5f904fcb393693be2131f76f94f3d6270) — feat(auth,ui,hub): browser SSO device login — one button,... · `2026-12-23` · oahsiao
-04. [`M2_ECHO@90a6db3`](https://github.com/M2Station/M2_ECHO/commit/90a6db3290a35fe9cdab05261d41d653ddc80b3a) — feat(hub,ui,auth): local test loop, explained ASR PROMPT,... · `2026-12-23` · oahsiao
-05. [`M2_MSAGUI@0e28892`](https://github.com/M2Station/M2_MSAGUI/commit/0e28892fbfb42ad59be68f55efcc42b9fb6d1ebc) — Use typing.Tuple for the LogLimit Compare Key alias so th... · `2026-12-23` · cin0429
-06. [`M2_ECHO@9dd64dd`](https://github.com/M2Station/M2_ECHO/commit/9dd64dda144491276e9998b727965f51420df1e8) — feat(update,hub): one configurable update URL and a local... · `2026-12-22` · oahsiao
-07. [`M2_MSAGUI@f3c53b3`](https://github.com/M2Station/M2_MSAGUI/commit/f3c53b3cbe78dd25e3f55f7e8b694f614842496d) — Document the one ZIP, NotAnalyzedItems tabs and folder na... · `2026-12-22` · cin0429
-08. [`M2_MSAGUI@ee8ec25`](https://github.com/M2Station/M2_MSAGUI/commit/ee8ec254e92ab29f7d662f035c945607ebe2b4bc) — Pack MSA into one ZIP and show the NotAnalyzed charts as ... · `2026-12-22` · cin0429
-09. [`M2_MSAGUI@5b0212d`](https://github.com/M2Station/M2_MSAGUI/commit/5b0212d47cc78936f63711809d1a7e464621ab73) — Document the NotAnalyzed chart options and ZIP C in MSAGU... · `2026-12-22` · cin0429
-10. [`M2_MSAGUI@3723877`](https://github.com/M2Station/M2_MSAGUI/commit/372387718613ed6714f22e7aa215b8232ae43b22) — Rename ZIP C to _MSA_Overall.zip and move the NotAnalyzed... · `2026-12-22` · cin0429
+01. [`M2_ECHO@93c1ba8`](https://github.com/M2Station/M2_ECHO/commit/93c1ba855bfb67e1672f7ba7d78032decc870d87) — feat(ui,review): review panel font size and import during... · `2026-12-24` · oahsiao
+02. [`M2_ECHO@39c04de`](https://github.com/M2Station/M2_ECHO/commit/39c04de2dd77d637f5f95b4ce674a27ccf9587d1) — v0.1.19 · `2026-12-23` · oahsiao
+03. [`M2_ECHO@dadeeb2`](https://github.com/M2Station/M2_ECHO/commit/dadeeb209e2f351943894b5f2701026157b89787) — fix(update): replace the portable files in place instead ... · `2026-12-23` · oahsiao
+04. [`M2_ECHO@6b2c5fa`](https://github.com/M2Station/M2_ECHO/commit/6b2c5fa06d32cbfb505ee485838c58dbe7b3cbed) — feat(hub,ui): render release notes as Markdown and delete... · `2026-12-23` · oahsiao
+05. [`M2_ECHO@b5c6d5f`](https://github.com/M2Station/M2_ECHO/commit/b5c6d5f3d0dec48bafde6422d343ef5ee8e25e92) — chore(release): write the 0.1.19 release notes · `2026-12-23` · oahsiao
+06. [`M2_ECHO@3527abb`](https://github.com/M2Station/M2_ECHO/commit/3527abbb22549996922b8d04f97f50dca2c2db58) — fix(vocab,review): keep only real terms for PRE_ASR and P... · `2026-12-23` · oahsiao
+07. [`M2_ECHO@8d0aafa`](https://github.com/M2Station/M2_ECHO/commit/8d0aafab9ed387b5900625056f0dc253089e1b21) — feat(hub,sso,app): sync the server-side hub — SSO relay, ... · `2026-12-23` · oahsiao
+08. [`M2_ECHO@23012b0`](https://github.com/M2Station/M2_ECHO/commit/23012b0d93cc88e749fa7787e47e3658d09a9203) — feat(auth,vocab,ui): bridge platform cookies and upload l... · `2026-12-23` · oahsiao
+09. [`M2_WIKI@afc8a71`](https://github.com/M2Station/M2_WIKI/commit/afc8a7106f4174d96210ea56727c591b3b821773) — ++rs-sam-automation · `2026-12-23` · Sebastian Liu
+10. [`M2_WIKI@7bbc05f`](https://github.com/M2Station/M2_WIKI/commit/7bbc05f45bef529843fdd5197340eea913ae3385) — add picture · `2026-12-23` · bofrankbo
 <!-- LATEST-CHANGES:END -->
 
 ---

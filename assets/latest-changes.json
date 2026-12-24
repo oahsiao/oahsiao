@@ -1,95 +1,95 @@
 {
-  "updated": "2026-12-23 16:31 TWN",
+  "updated": "2026-12-24 16:29 TWN",
   "latestChanges": [
     {
-      "date": 1798011671000,
-      "committedDate": "2026-12-23T07:41:11Z",
-      "header": "Document the NotAnalyzed button entry page, chart tab controls and Python 3.8 fix in MSAGUI_v30",
-      "repo": "M2_MSAGUI",
-      "url": "https://github.com/M2Station/M2_MSAGUI/commit/e51ce71ae53b8e052d7b410e9621cdac8d830fdc",
-      "sha": "e51ce71",
-      "login": "cin0429"
-    },
-    {
-      "date": 1798010434000,
-      "committedDate": "2026-12-23T07:20:34Z",
-      "header": "NotAnalyzedItems: one-row chart header, filled reason buttons, empty-reason notes, Next file button, and an entry page for the NotAnalyzed buttons",
-      "repo": "M2_MSAGUI",
-      "url": "https://github.com/M2Station/M2_MSAGUI/commit/13c1931ee2f4b02835c0262c99ea99ac23f098c1",
-      "sha": "13c1931",
-      "login": "cin0429"
-    },
-    {
-      "date": 1798003855000,
-      "committedDate": "2026-12-23T05:30:55Z",
-      "header": "feat(auth,ui,hub): browser SSO device login — one button, no password (#35)",
+      "date": 1798081361000,
+      "committedDate": "2026-12-24T03:02:41Z",
+      "header": "feat(ui,review): review panel font size and import during recording (#38)",
       "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/ea77b7b5f904fcb393693be2131f76f94f3d6270",
-      "sha": "ea77b7b",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/93c1ba855bfb67e1672f7ba7d78032decc870d87",
+      "sha": "93c1ba8",
       "login": "oahsiao"
     },
     {
-      "date": 1797997651000,
-      "committedDate": "2026-12-23T03:47:31Z",
-      "header": "feat(hub,ui,auth): local test loop, explained ASR PROMPT, new password (#34)",
+      "date": 1798024240000,
+      "committedDate": "2026-12-23T11:10:40Z",
+      "header": "v0.1.19",
       "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/90a6db3290a35fe9cdab05261d41d653ddc80b3a",
-      "sha": "90a6db3",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/39c04de2dd77d637f5f95b4ce674a27ccf9587d1",
+      "sha": "39c04de",
       "login": "oahsiao"
     },
     {
-      "date": 1797995400000,
-      "committedDate": "2026-12-23T03:10:00Z",
-      "header": "Use typing.Tuple for the LogLimit Compare Key alias so the Python 3.8 exe starts",
-      "repo": "M2_MSAGUI",
-      "url": "https://github.com/M2Station/M2_MSAGUI/commit/0e28892fbfb42ad59be68f55efcc42b9fb6d1ebc",
-      "sha": "0e28892",
-      "login": "cin0429"
-    },
-    {
-      "date": 1797960478000,
-      "committedDate": "2026-12-22T17:27:58Z",
-      "header": "feat(update,hub): one configurable update URL and a local fake hub for testing (#33)",
+      "date": 1798024240000,
+      "committedDate": "2026-12-23T11:10:40Z",
+      "header": "fix(update): replace the portable files in place instead of a script in %TEMP%",
       "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/9dd64dda144491276e9998b727965f51420df1e8",
-      "sha": "9dd64dd",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/dadeeb209e2f351943894b5f2701026157b89787",
+      "sha": "dadeeb2",
       "login": "oahsiao"
     },
     {
-      "date": 1797955372000,
-      "committedDate": "2026-12-22T16:02:52Z",
-      "header": "Document the one ZIP, NotAnalyzedItems tabs and folder names in MSAGUI_v30",
-      "repo": "M2_MSAGUI",
-      "url": "https://github.com/M2Station/M2_MSAGUI/commit/f3c53b3cbe78dd25e3f55f7e8b694f614842496d",
-      "sha": "f3c53b3",
-      "login": "cin0429"
+      "date": 1798024236000,
+      "committedDate": "2026-12-23T11:10:36Z",
+      "header": "feat(hub,ui): render release notes as Markdown and delete a retired build for real",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/6b2c5fa06d32cbfb505ee485838c58dbe7b3cbed",
+      "sha": "6b2c5fa",
+      "login": "oahsiao"
     },
     {
-      "date": 1797955371000,
-      "committedDate": "2026-12-22T16:02:51Z",
-      "header": "Pack MSA into one ZIP and show the NotAnalyzed charts as tabs in NotAnalyzedItems.html",
-      "repo": "M2_MSAGUI",
-      "url": "https://github.com/M2Station/M2_MSAGUI/commit/ee8ec254e92ab29f7d662f035c945607ebe2b4bc",
-      "sha": "ee8ec25",
-      "login": "cin0429"
+      "date": 1798023002000,
+      "committedDate": "2026-12-23T10:50:02Z",
+      "header": "chore(release): write the 0.1.19 release notes",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/b5c6d5f3d0dec48bafde6422d343ef5ee8e25e92",
+      "sha": "b5c6d5f",
+      "login": "oahsiao"
     },
     {
-      "date": 1797939123000,
-      "committedDate": "2026-12-22T11:32:03Z",
-      "header": "Document the NotAnalyzed chart options and ZIP C in MSAGUI_v29",
-      "repo": "M2_MSAGUI",
-      "url": "https://github.com/M2Station/M2_MSAGUI/commit/5b0212d47cc78936f63711809d1a7e464621ab73",
-      "sha": "5b0212d",
-      "login": "cin0429"
+      "date": 1798022651000,
+      "committedDate": "2026-12-23T10:44:11Z",
+      "header": "fix(vocab,review): keep only real terms for PRE_ASR and POST_ASR (#36)",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/3527abbb22549996922b8d04f97f50dca2c2db58",
+      "sha": "3527abb",
+      "login": "oahsiao"
     },
     {
-      "date": 1797938460000,
-      "committedDate": "2026-12-22T11:21:00Z",
-      "header": "Rename ZIP C to _MSA_Overall.zip and move the NotAnalyzed buttons to a new row",
-      "repo": "M2_MSAGUI",
-      "url": "https://github.com/M2Station/M2_MSAGUI/commit/372387718613ed6714f22e7aa215b8232ae43b22",
-      "sha": "3723877",
-      "login": "cin0429"
+      "date": 1798022553000,
+      "committedDate": "2026-12-23T10:42:33Z",
+      "header": "feat(hub,sso,app): sync the server-side hub — SSO relay, APP device login, activity audit",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/8d0aafab9ed387b5900625056f0dc253089e1b21",
+      "sha": "8d0aafa",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1798022355000,
+      "committedDate": "2026-12-23T10:39:15Z",
+      "header": "feat(auth,vocab,ui): bridge platform cookies and upload local terms (#37)",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/23012b0d93cc88e749fa7787e47e3658d09a9203",
+      "sha": "23012b0",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1798020073000,
+      "committedDate": "2026-12-23T10:01:13Z",
+      "header": "++rs-sam-automation",
+      "repo": "M2_WIKI",
+      "url": "https://github.com/M2Station/M2_WIKI/commit/afc8a7106f4174d96210ea56727c591b3b821773",
+      "sha": "afc8a71",
+      "login": "Sebastian Liu"
+    },
+    {
+      "date": 1798016381000,
+      "committedDate": "2026-12-23T08:59:41Z",
+      "header": "add picture",
+      "repo": "M2_WIKI",
+      "url": "https://github.com/M2Station/M2_WIKI/commit/7bbc05f45bef529843fdd5197340eea913ae3385",
+      "sha": "7bbc05f",
+      "login": "bofrankbo"
     }
   ]
 }
