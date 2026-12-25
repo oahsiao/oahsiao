@@ -57,16 +57,16 @@
 > Newest commits across all org repos · click a commit to open the change
 
 <!-- LATEST-CHANGES:START -->
-01. [`M2_ECHO@93c1ba8`](https://github.com/M2Station/M2_ECHO/commit/93c1ba855bfb67e1672f7ba7d78032decc870d87) — feat(ui,review): review panel font size and import during... · `2026-12-24` · oahsiao
-02. [`M2_ECHO@39c04de`](https://github.com/M2Station/M2_ECHO/commit/39c04de2dd77d637f5f95b4ce674a27ccf9587d1) — v0.1.19 · `2026-12-23` · oahsiao
-03. [`M2_ECHO@dadeeb2`](https://github.com/M2Station/M2_ECHO/commit/dadeeb209e2f351943894b5f2701026157b89787) — fix(update): replace the portable files in place instead ... · `2026-12-23` · oahsiao
-04. [`M2_ECHO@6b2c5fa`](https://github.com/M2Station/M2_ECHO/commit/6b2c5fa06d32cbfb505ee485838c58dbe7b3cbed) — feat(hub,ui): render release notes as Markdown and delete... · `2026-12-23` · oahsiao
-05. [`M2_ECHO@b5c6d5f`](https://github.com/M2Station/M2_ECHO/commit/b5c6d5f3d0dec48bafde6422d343ef5ee8e25e92) — chore(release): write the 0.1.19 release notes · `2026-12-23` · oahsiao
-06. [`M2_ECHO@3527abb`](https://github.com/M2Station/M2_ECHO/commit/3527abbb22549996922b8d04f97f50dca2c2db58) — fix(vocab,review): keep only real terms for PRE_ASR and P... · `2026-12-23` · oahsiao
-07. [`M2_ECHO@8d0aafa`](https://github.com/M2Station/M2_ECHO/commit/8d0aafab9ed387b5900625056f0dc253089e1b21) — feat(hub,sso,app): sync the server-side hub — SSO relay, ... · `2026-12-23` · oahsiao
-08. [`M2_ECHO@23012b0`](https://github.com/M2Station/M2_ECHO/commit/23012b0d93cc88e749fa7787e47e3658d09a9203) — feat(auth,vocab,ui): bridge platform cookies and upload l... · `2026-12-23` · oahsiao
-09. [`M2_WIKI@afc8a71`](https://github.com/M2Station/M2_WIKI/commit/afc8a7106f4174d96210ea56727c591b3b821773) — ++rs-sam-automation · `2026-12-23` · Sebastian Liu
-10. [`M2_WIKI@7bbc05f`](https://github.com/M2Station/M2_WIKI/commit/7bbc05f45bef529843fdd5197340eea913ae3385) — add picture · `2026-12-23` · bofrankbo
+01. [`M2_ECHO@ac17d10`](https://github.com/M2Station/M2_ECHO/commit/ac17d1081261298aab9fb1fc6aa28757232123af) — fix(release): say what failed and how to fix it in prefli... · `2026-12-24` · oahsiao
+02. [`M2_ECHO@30d5629`](https://github.com/M2Station/M2_ECHO/commit/30d56293cb6a60be9a1de8ff03e6b90aa18f3fa3) — v0.1.21 · `2026-12-24` · oahsiao
+03. [`M2_ECHO@b46edb8`](https://github.com/M2Station/M2_ECHO/commit/b46edb827befcf18cf5a80e6340fe2382cdd64ae) — chore(release): write the 0.1.21 release notes · `2026-12-24` · oahsiao
+04. [`M2_ECHO@8599dfc`](https://github.com/M2Station/M2_ECHO/commit/8599dfcc5a5ad11fc6f9756956a57e7b0c596d4e) — fix(release): validate release notes during preflight bef... · `2026-12-24` · oahsiao
+05. [`M2_ECHO@9ea93c7`](https://github.com/M2Station/M2_ECHO/commit/9ea93c7f5ed7b32bf861899adf93ea801ef93a5b) — feat(vocab,ui): overhaul vocabulary center and hub settin... · `2026-12-24` · oahsiao
+06. [`M2_ECHO@c5a6316`](https://github.com/M2Station/M2_ECHO/commit/c5a6316a81980fd151d3b3f57ed567d400331fe8) — feat(ui): scale the empty-state M2 logo with the transcri... · `2026-12-24` · oahsiao
+07. [`.github@f9ff1c2`](https://github.com/M2Station/.github/commit/f9ff1c27a87a2282d241bd1efd8c84824573ca93) — chore: sync latest changes [skip ci] · `2026-12-24` · github-actions[bot]
+08. [`M2_ECHO@898ffc7`](https://github.com/M2Station/M2_ECHO/commit/898ffc75b72f1f77ffa0d8d3b70af0ad18866054) — feat(archive,ui): answer all pending recordings in one di... · `2026-12-24` · oahsiao
+09. [`M2_ECHO@93c1ba8`](https://github.com/M2Station/M2_ECHO/commit/93c1ba855bfb67e1672f7ba7d78032decc870d87) — feat(ui,review): review panel font size and import during... · `2026-12-24` · oahsiao
+10. [`M2_ECHO@39c04de`](https://github.com/M2Station/M2_ECHO/commit/39c04de2dd77d637f5f95b4ce674a27ccf9587d1) — v0.1.19 · `2026-12-23` · oahsiao
 <!-- LATEST-CHANGES:END -->
 
 ---

@@ -1,6 +1,78 @@
 {
-  "updated": "2026-12-24 16:29 TWN",
+  "updated": "2026-12-25 16:45 TWN",
   "latestChanges": [
+    {
+      "date": 1798111935000,
+      "committedDate": "2026-12-24T11:32:15Z",
+      "header": "fix(release): say what failed and how to fix it in preflight and packaging",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/ac17d1081261298aab9fb1fc6aa28757232123af",
+      "sha": "ac17d10",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1798105363000,
+      "committedDate": "2026-12-24T09:42:43Z",
+      "header": "v0.1.21",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/30d56293cb6a60be9a1de8ff03e6b90aa18f3fa3",
+      "sha": "30d5629",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1798105363000,
+      "committedDate": "2026-12-24T09:42:43Z",
+      "header": "chore(release): write the 0.1.21 release notes",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/b46edb827befcf18cf5a80e6340fe2382cdd64ae",
+      "sha": "b46edb8",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1798105363000,
+      "committedDate": "2026-12-24T09:42:43Z",
+      "header": "fix(release): validate release notes during preflight before building",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/8599dfcc5a5ad11fc6f9756956a57e7b0c596d4e",
+      "sha": "8599dfc",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1798104767000,
+      "committedDate": "2026-12-24T09:32:47Z",
+      "header": "feat(vocab,ui): overhaul vocabulary center and hub settings (#42)",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/9ea93c7f5ed7b32bf861899adf93ea801ef93a5b",
+      "sha": "9ea93c7",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1798103834000,
+      "committedDate": "2026-12-24T09:17:14Z",
+      "header": "feat(ui): scale the empty-state M2 logo with the transcript panel (#41)",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/c5a6316a81980fd151d3b3f57ed567d400331fe8",
+      "sha": "c5a6316",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1798103168000,
+      "committedDate": "2026-12-24T09:06:08Z",
+      "header": "chore: sync latest changes [skip ci]",
+      "repo": ".github",
+      "url": "https://github.com/M2Station/.github/commit/f9ff1c27a87a2282d241bd1efd8c84824573ca93",
+      "sha": "f9ff1c2",
+      "login": "github-actions[bot]"
+    },
+    {
+      "date": 1798102208000,
+      "committedDate": "2026-12-24T08:50:08Z",
+      "header": "feat(archive,ui): answer all pending recordings in one dialog (#40)",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/898ffc75b72f1f77ffa0d8d3b70af0ad18866054",
+      "sha": "898ffc7",
+      "login": "oahsiao"
+    },
     {
       "date": 1798081361000,
       "committedDate": "2026-12-24T03:02:41Z",
@@ -18,78 +90,6 @@
       "url": "https://github.com/M2Station/M2_ECHO/commit/39c04de2dd77d637f5f95b4ce674a27ccf9587d1",
       "sha": "39c04de",
       "login": "oahsiao"
-    },
-    {
-      "date": 1798024240000,
-      "committedDate": "2026-12-23T11:10:40Z",
-      "header": "fix(update): replace the portable files in place instead of a script in %TEMP%",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/dadeeb209e2f351943894b5f2701026157b89787",
-      "sha": "dadeeb2",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1798024236000,
-      "committedDate": "2026-12-23T11:10:36Z",
-      "header": "feat(hub,ui): render release notes as Markdown and delete a retired build for real",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/6b2c5fa06d32cbfb505ee485838c58dbe7b3cbed",
-      "sha": "6b2c5fa",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1798023002000,
-      "committedDate": "2026-12-23T10:50:02Z",
-      "header": "chore(release): write the 0.1.19 release notes",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/b5c6d5f3d0dec48bafde6422d343ef5ee8e25e92",
-      "sha": "b5c6d5f",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1798022651000,
-      "committedDate": "2026-12-23T10:44:11Z",
-      "header": "fix(vocab,review): keep only real terms for PRE_ASR and POST_ASR (#36)",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/3527abbb22549996922b8d04f97f50dca2c2db58",
-      "sha": "3527abb",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1798022553000,
-      "committedDate": "2026-12-23T10:42:33Z",
-      "header": "feat(hub,sso,app): sync the server-side hub — SSO relay, APP device login, activity audit",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/8d0aafab9ed387b5900625056f0dc253089e1b21",
-      "sha": "8d0aafa",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1798022355000,
-      "committedDate": "2026-12-23T10:39:15Z",
-      "header": "feat(auth,vocab,ui): bridge platform cookies and upload local terms (#37)",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/23012b0d93cc88e749fa7787e47e3658d09a9203",
-      "sha": "23012b0",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1798020073000,
-      "committedDate": "2026-12-23T10:01:13Z",
-      "header": "++rs-sam-automation",
-      "repo": "M2_WIKI",
-      "url": "https://github.com/M2Station/M2_WIKI/commit/afc8a7106f4174d96210ea56727c591b3b821773",
-      "sha": "afc8a71",
-      "login": "Sebastian Liu"
-    },
-    {
-      "date": 1798016381000,
-      "committedDate": "2026-12-23T08:59:41Z",
-      "header": "add picture",
-      "repo": "M2_WIKI",
-      "url": "https://github.com/M2Station/M2_WIKI/commit/7bbc05f45bef529843fdd5197340eea913ae3385",
-      "sha": "7bbc05f",
-      "login": "bofrankbo"
     }
   ]
 }
