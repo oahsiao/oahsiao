@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-26 16:22 TWN",
+  "updated": "2026-12-27 16:28 TWN",
   "latestChanges": [
+    {
+      "date": 1798280145000,
+      "committedDate": "2026-12-26T10:15:45Z",
+      "header": "MiniRequirement.html with Reports/ and DEBUG/ in each Mini_Check folder, 6x5 label uses DUT x repeats >= 30, message when the Statistics source has several mtpRename files; MSAGUI_v31 docs",
+      "repo": "M2_MSAGUI",
+      "url": "https://github.com/M2Station/M2_MSAGUI/commit/9dd51fa2131540764dc5ea054aa3e0af890d7271",
+      "sha": "9dd51fa",
+      "login": "cin0429"
+    },
+    {
+      "date": 1798280143000,
+      "committedDate": "2026-12-26T10:15:43Z",
+      "header": "Dashboards for Distribution / Variability buttons with All Readings main charts, outlier marks in every chart, Next page button on split chart pages, full-width reports, SpecLimit Patch edit fix; MSAGUI_v31 docs",
+      "repo": "M2_MSAGUI",
+      "url": "https://github.com/M2Station/M2_MSAGUI/commit/4cca70a192009a725efaae479e061f8261e5b23b",
+      "sha": "4cca70a",
+      "login": "cin0429"
+    },
+    {
+      "date": 1798280139000,
+      "committedDate": "2026-12-26T10:15:39Z",
+      "header": "Charts of test items not analyzed for Distribution Report / Explorer, Variability and Customize Distribution, one header style for all reports, new MSA Summary header; MSAGUI_v31 docs",
+      "repo": "M2_MSAGUI",
+      "url": "https://github.com/M2Station/M2_MSAGUI/commit/ea7c3bc6d98512d313a6609ac5dd739de96840a3",
+      "sha": "ea7c3bc",
+      "login": "cin0429"
+    },
+    {
+      "date": 1798280137000,
+      "committedDate": "2026-12-26T10:15:37Z",
+      "header": "NotAnalyzedItems: foldable left menu for the item list and charts, folded by default when opened from MSA_Dashboard.html",
+      "repo": "M2_MSAGUI",
+      "url": "https://github.com/M2Station/M2_MSAGUI/commit/549531c685dc865407e7149ce20092e200af7c04",
+      "sha": "549531c",
+      "login": "cin0429"
+    },
+    {
+      "date": 1798280135000,
+      "committedDate": "2026-12-26T10:15:35Z",
+      "header": "MSA_Dashboard.html with a foldable report menu and Reports/ folder layout, English / 中文 switch in every report, chart search across files, one-row MSA Summary header",
+      "repo": "M2_MSAGUI",
+      "url": "https://github.com/M2Station/M2_MSAGUI/commit/1031e25c5e865cdb6352c93ff9b1ceb33aa2421e",
+      "sha": "1031e25",
+      "login": "cin0429"
+    },
+    {
+      "date": 1798275174000,
+      "committedDate": "2026-12-26T08:52:54Z",
+      "header": "chore: sync latest changes [skip ci]",
+      "repo": ".github",
+      "url": "https://github.com/M2Station/.github/commit/1f1981d1afeec818f590a0171e559cf7f52afacd",
+      "sha": "1f1981d",
+      "login": "github-actions[bot]"
+    },
     {
       "date": 1798190283000,
       "committedDate": "2026-12-25T09:18:03Z",
@@ -35,60 +89,6 @@
       "repo": "M2_ECHO",
       "url": "https://github.com/M2Station/M2_ECHO/commit/b46edb827befcf18cf5a80e6340fe2382cdd64ae",
       "sha": "b46edb8",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1798105363000,
-      "committedDate": "2026-12-24T09:42:43Z",
-      "header": "fix(release): validate release notes during preflight before building",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/8599dfcc5a5ad11fc6f9756956a57e7b0c596d4e",
-      "sha": "8599dfc",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1798104767000,
-      "committedDate": "2026-12-24T09:32:47Z",
-      "header": "feat(vocab,ui): overhaul vocabulary center and hub settings (#42)",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/9ea93c7f5ed7b32bf861899adf93ea801ef93a5b",
-      "sha": "9ea93c7",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1798103834000,
-      "committedDate": "2026-12-24T09:17:14Z",
-      "header": "feat(ui): scale the empty-state M2 logo with the transcript panel (#41)",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/c5a6316a81980fd151d3b3f57ed567d400331fe8",
-      "sha": "c5a6316",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1798103168000,
-      "committedDate": "2026-12-24T09:06:08Z",
-      "header": "chore: sync latest changes [skip ci]",
-      "repo": ".github",
-      "url": "https://github.com/M2Station/.github/commit/f9ff1c27a87a2282d241bd1efd8c84824573ca93",
-      "sha": "f9ff1c2",
-      "login": "github-actions[bot]"
-    },
-    {
-      "date": 1798102208000,
-      "committedDate": "2026-12-24T08:50:08Z",
-      "header": "feat(archive,ui): answer all pending recordings in one dialog (#40)",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/898ffc75b72f1f77ffa0d8d3b70af0ad18866054",
-      "sha": "898ffc7",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1798081361000,
-      "committedDate": "2026-12-24T03:02:41Z",
-      "header": "feat(ui,review): review panel font size and import during recording (#38)",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/93c1ba855bfb67e1672f7ba7d78032decc870d87",
-      "sha": "93c1ba8",
       "login": "oahsiao"
     }
   ]
