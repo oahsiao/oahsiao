@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-27 16:28 TWN",
+  "updated": "2026-12-28 17:31 TWN",
   "latestChanges": [
+    {
+      "date": 1798447350000,
+      "committedDate": "2026-12-28T08:42:30Z",
+      "header": "Add agent prompt section in rs sam automation",
+      "repo": "M2_WIKI",
+      "url": "https://github.com/M2Station/M2_WIKI/commit/738b637bd95bc48cac2fd4ca34f52f59c2197b1b",
+      "sha": "738b637",
+      "login": "Sebastian Liu"
+    },
+    {
+      "date": 1798362564000,
+      "committedDate": "2026-12-27T09:09:24Z",
+      "header": "chore: sync latest changes [skip ci]",
+      "repo": ".github",
+      "url": "https://github.com/M2Station/.github/commit/7907ee368b1a7b596941f79210cd278f4d762a02",
+      "sha": "7907ee3",
+      "login": "github-actions[bot]"
+    },
     {
       "date": 1798280145000,
       "committedDate": "2026-12-26T10:15:45Z",
@@ -71,24 +89,6 @@
       "repo": "M2_ECHO",
       "url": "https://github.com/M2Station/M2_ECHO/commit/ac17d1081261298aab9fb1fc6aa28757232123af",
       "sha": "ac17d10",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1798105363000,
-      "committedDate": "2026-12-24T09:42:43Z",
-      "header": "v0.1.21",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/30d56293cb6a60be9a1de8ff03e6b90aa18f3fa3",
-      "sha": "30d5629",
-      "login": "oahsiao"
-    },
-    {
-      "date": 1798105363000,
-      "committedDate": "2026-12-24T09:42:43Z",
-      "header": "chore(release): write the 0.1.21 release notes",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/b46edb827befcf18cf5a80e6340fe2382cdd64ae",
-      "sha": "b46edb8",
       "login": "oahsiao"
     }
   ]

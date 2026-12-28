@@ -57,16 +57,16 @@
 > Newest commits across all org repos · click a commit to open the change
 
 <!-- LATEST-CHANGES:START -->
-01. [`M2_MSAGUI@9dd51fa`](https://github.com/M2Station/M2_MSAGUI/commit/9dd51fa2131540764dc5ea054aa3e0af890d7271) — MiniRequirement.html with Reports/ and DEBUG/ in each Min... · `2026-12-26` · cin0429
-02. [`M2_MSAGUI@4cca70a`](https://github.com/M2Station/M2_MSAGUI/commit/4cca70a192009a725efaae479e061f8261e5b23b) — Dashboards for Distribution / Variability buttons with Al... · `2026-12-26` · cin0429
-03. [`M2_MSAGUI@ea7c3bc`](https://github.com/M2Station/M2_MSAGUI/commit/ea7c3bc6d98512d313a6609ac5dd739de96840a3) — Charts of test items not analyzed for Distribution Report... · `2026-12-26` · cin0429
-04. [`M2_MSAGUI@549531c`](https://github.com/M2Station/M2_MSAGUI/commit/549531c685dc865407e7149ce20092e200af7c04) — NotAnalyzedItems: foldable left menu for the item list an... · `2026-12-26` · cin0429
-05. [`M2_MSAGUI@1031e25`](https://github.com/M2Station/M2_MSAGUI/commit/1031e25c5e865cdb6352c93ff9b1ceb33aa2421e) — MSA_Dashboard.html with a foldable report menu and Report... · `2026-12-26` · cin0429
-06. [`.github@1f1981d`](https://github.com/M2Station/.github/commit/1f1981d1afeec818f590a0171e559cf7f52afacd) — chore: sync latest changes [skip ci] · `2026-12-26` · github-actions[bot]
-07. [`.github@72ae883`](https://github.com/M2Station/.github/commit/72ae883f98a777604478b20e8de40dc949679dbb) — chore: sync latest changes [skip ci] · `2026-12-25` · github-actions[bot]
-08. [`M2_ECHO@ac17d10`](https://github.com/M2Station/M2_ECHO/commit/ac17d1081261298aab9fb1fc6aa28757232123af) — fix(release): say what failed and how to fix it in prefli... · `2026-12-24` · oahsiao
-09. [`M2_ECHO@30d5629`](https://github.com/M2Station/M2_ECHO/commit/30d56293cb6a60be9a1de8ff03e6b90aa18f3fa3) — v0.1.21 · `2026-12-24` · oahsiao
-10. [`M2_ECHO@b46edb8`](https://github.com/M2Station/M2_ECHO/commit/b46edb827befcf18cf5a80e6340fe2382cdd64ae) — chore(release): write the 0.1.21 release notes · `2026-12-24` · oahsiao
+01. [`M2_WIKI@738b637`](https://github.com/M2Station/M2_WIKI/commit/738b637bd95bc48cac2fd4ca34f52f59c2197b1b) — Add agent prompt section in rs sam automation · `2026-12-28` · Sebastian Liu
+02. [`.github@7907ee3`](https://github.com/M2Station/.github/commit/7907ee368b1a7b596941f79210cd278f4d762a02) — chore: sync latest changes [skip ci] · `2026-12-27` · github-actions[bot]
+03. [`M2_MSAGUI@9dd51fa`](https://github.com/M2Station/M2_MSAGUI/commit/9dd51fa2131540764dc5ea054aa3e0af890d7271) — MiniRequirement.html with Reports/ and DEBUG/ in each Min... · `2026-12-26` · cin0429
+04. [`M2_MSAGUI@4cca70a`](https://github.com/M2Station/M2_MSAGUI/commit/4cca70a192009a725efaae479e061f8261e5b23b) — Dashboards for Distribution / Variability buttons with Al... · `2026-12-26` · cin0429
+05. [`M2_MSAGUI@ea7c3bc`](https://github.com/M2Station/M2_MSAGUI/commit/ea7c3bc6d98512d313a6609ac5dd739de96840a3) — Charts of test items not analyzed for Distribution Report... · `2026-12-26` · cin0429
+06. [`M2_MSAGUI@549531c`](https://github.com/M2Station/M2_MSAGUI/commit/549531c685dc865407e7149ce20092e200af7c04) — NotAnalyzedItems: foldable left menu for the item list an... · `2026-12-26` · cin0429
+07. [`M2_MSAGUI@1031e25`](https://github.com/M2Station/M2_MSAGUI/commit/1031e25c5e865cdb6352c93ff9b1ceb33aa2421e) — MSA_Dashboard.html with a foldable report menu and Report... · `2026-12-26` · cin0429
+08. [`.github@1f1981d`](https://github.com/M2Station/.github/commit/1f1981d1afeec818f590a0171e559cf7f52afacd) — chore: sync latest changes [skip ci] · `2026-12-26` · github-actions[bot]
+09. [`.github@72ae883`](https://github.com/M2Station/.github/commit/72ae883f98a777604478b20e8de40dc949679dbb) — chore: sync latest changes [skip ci] · `2026-12-25` · github-actions[bot]
+10. [`M2_ECHO@ac17d10`](https://github.com/M2Station/M2_ECHO/commit/ac17d1081261298aab9fb1fc6aa28757232123af) — fix(release): say what failed and how to fix it in prefli... · `2026-12-24` · oahsiao
 <!-- LATEST-CHANGES:END -->
 
 ---
