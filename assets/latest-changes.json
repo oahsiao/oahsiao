@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-28 17:31 TWN",
+  "updated": "2026-12-29 17:15 TWN",
   "latestChanges": [
+    {
+      "date": 1798512015000,
+      "committedDate": "2026-12-29T02:40:15Z",
+      "header": "Clickable Ppk x GRR grid in the header of Distribution / Variability charts, Ppk and small grid on each Distribution item, outliers kept in the calculation marked in blue, Ppk filter in Distribution Explorer; MSAGUI_v32 docs",
+      "repo": "M2_MSAGUI",
+      "url": "https://github.com/M2Station/M2_MSAGUI/commit/f99c614f34de091b93439cb542c05323d3ee04e8",
+      "sha": "f99c614",
+      "login": "cin0429"
+    },
+    {
+      "date": 1798452326000,
+      "committedDate": "2026-12-28T10:05:26Z",
+      "header": "chore: sync latest changes [skip ci]",
+      "repo": ".github",
+      "url": "https://github.com/M2Station/.github/commit/4da1caf0ac6b93ef4704f4cfb90472294c71f2ff",
+      "sha": "4da1caf",
+      "login": "github-actions[bot]"
+    },
     {
       "date": 1798447350000,
       "committedDate": "2026-12-28T08:42:30Z",
@@ -72,24 +90,6 @@
       "url": "https://github.com/M2Station/.github/commit/1f1981d1afeec818f590a0171e559cf7f52afacd",
       "sha": "1f1981d",
       "login": "github-actions[bot]"
-    },
-    {
-      "date": 1798190283000,
-      "committedDate": "2026-12-25T09:18:03Z",
-      "header": "chore: sync latest changes [skip ci]",
-      "repo": ".github",
-      "url": "https://github.com/M2Station/.github/commit/72ae883f98a777604478b20e8de40dc949679dbb",
-      "sha": "72ae883",
-      "login": "github-actions[bot]"
-    },
-    {
-      "date": 1798111935000,
-      "committedDate": "2026-12-24T11:32:15Z",
-      "header": "fix(release): say what failed and how to fix it in preflight and packaging",
-      "repo": "M2_ECHO",
-      "url": "https://github.com/M2Station/M2_ECHO/commit/ac17d1081261298aab9fb1fc6aa28757232123af",
-      "sha": "ac17d10",
-      "login": "oahsiao"
     }
   ]
 }
