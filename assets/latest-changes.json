@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-29 17:15 TWN",
+  "updated": "2026-12-30 17:05 TWN",
   "latestChanges": [
+    {
+      "date": 1798598446000,
+      "committedDate": "2026-12-30T02:40:46Z",
+      "header": "feat(vocab,asr): auto prompt default, login identity, clear terms",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/a494ab406d6f39b8792d1c761d294c2a00adc200",
+      "sha": "a494ab4",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1798593452000,
+      "committedDate": "2026-12-30T01:17:32Z",
+      "header": "v0.1.22",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/9e8772a9bf8a1bbc0d4915aeedeaa36065c885d9",
+      "sha": "9e8772a",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1798592405000,
+      "committedDate": "2026-12-30T01:00:05Z",
+      "header": "fix(release): generate notes automatically when note version differs (#44)",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/367f69595e3cda44394af2a9c030cdcdca56ac26",
+      "sha": "367f695",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1798591999000,
+      "committedDate": "2026-12-30T00:53:19Z",
+      "header": "fix(review): scope transcript review prompt to terminology (#43)",
+      "repo": "M2_ECHO",
+      "url": "https://github.com/M2Station/M2_ECHO/commit/bc5cd5e1746f1785c2734f3d6dbf11176c72382e",
+      "sha": "bc5cd5e",
+      "login": "oahsiao"
+    },
+    {
+      "date": 1798550904000,
+      "committedDate": "2026-12-29T13:28:24Z",
+      "header": "Outliers excluded = orange and kept = blue in every report, linked reason tags on the NotAnalyzed pages, Mini_Check ZIP attached to the Statistics email, received structure instead of 0x0x0, MSA no longer stops at TestTime when only the JSON mtpRename CSV is given; MSAGUI_v33 docs",
+      "repo": "M2_MSAGUI",
+      "url": "https://github.com/M2Station/M2_MSAGUI/commit/1cbdb570d276217eff13d013591c979daf6082bb",
+      "sha": "1cbdb57",
+      "login": "cin0429"
+    },
+    {
+      "date": 1798537810000,
+      "committedDate": "2026-12-29T09:50:10Z",
+      "header": "chore: sync latest changes [skip ci]",
+      "repo": ".github",
+      "url": "https://github.com/M2Station/.github/commit/8c49015fa1ab309bd5a11b92bf7e25dc923ce21e",
+      "sha": "8c49015",
+      "login": "github-actions[bot]"
+    },
     {
       "date": 1798512015000,
       "committedDate": "2026-12-29T02:40:15Z",
@@ -35,60 +89,6 @@
       "repo": ".github",
       "url": "https://github.com/M2Station/.github/commit/7907ee368b1a7b596941f79210cd278f4d762a02",
       "sha": "7907ee3",
-      "login": "github-actions[bot]"
-    },
-    {
-      "date": 1798280145000,
-      "committedDate": "2026-12-26T10:15:45Z",
-      "header": "MiniRequirement.html with Reports/ and DEBUG/ in each Mini_Check folder, 6x5 label uses DUT x repeats >= 30, message when the Statistics source has several mtpRename files; MSAGUI_v31 docs",
-      "repo": "M2_MSAGUI",
-      "url": "https://github.com/M2Station/M2_MSAGUI/commit/9dd51fa2131540764dc5ea054aa3e0af890d7271",
-      "sha": "9dd51fa",
-      "login": "cin0429"
-    },
-    {
-      "date": 1798280143000,
-      "committedDate": "2026-12-26T10:15:43Z",
-      "header": "Dashboards for Distribution / Variability buttons with All Readings main charts, outlier marks in every chart, Next page button on split chart pages, full-width reports, SpecLimit Patch edit fix; MSAGUI_v31 docs",
-      "repo": "M2_MSAGUI",
-      "url": "https://github.com/M2Station/M2_MSAGUI/commit/4cca70a192009a725efaae479e061f8261e5b23b",
-      "sha": "4cca70a",
-      "login": "cin0429"
-    },
-    {
-      "date": 1798280139000,
-      "committedDate": "2026-12-26T10:15:39Z",
-      "header": "Charts of test items not analyzed for Distribution Report / Explorer, Variability and Customize Distribution, one header style for all reports, new MSA Summary header; MSAGUI_v31 docs",
-      "repo": "M2_MSAGUI",
-      "url": "https://github.com/M2Station/M2_MSAGUI/commit/ea7c3bc6d98512d313a6609ac5dd739de96840a3",
-      "sha": "ea7c3bc",
-      "login": "cin0429"
-    },
-    {
-      "date": 1798280137000,
-      "committedDate": "2026-12-26T10:15:37Z",
-      "header": "NotAnalyzedItems: foldable left menu for the item list and charts, folded by default when opened from MSA_Dashboard.html",
-      "repo": "M2_MSAGUI",
-      "url": "https://github.com/M2Station/M2_MSAGUI/commit/549531c685dc865407e7149ce20092e200af7c04",
-      "sha": "549531c",
-      "login": "cin0429"
-    },
-    {
-      "date": 1798280135000,
-      "committedDate": "2026-12-26T10:15:35Z",
-      "header": "MSA_Dashboard.html with a foldable report menu and Reports/ folder layout, English / 中文 switch in every report, chart search across files, one-row MSA Summary header",
-      "repo": "M2_MSAGUI",
-      "url": "https://github.com/M2Station/M2_MSAGUI/commit/1031e25c5e865cdb6352c93ff9b1ceb33aa2421e",
-      "sha": "1031e25",
-      "login": "cin0429"
-    },
-    {
-      "date": 1798275174000,
-      "committedDate": "2026-12-26T08:52:54Z",
-      "header": "chore: sync latest changes [skip ci]",
-      "repo": ".github",
-      "url": "https://github.com/M2Station/.github/commit/1f1981d1afeec818f590a0171e559cf7f52afacd",
-      "sha": "1f1981d",
       "login": "github-actions[bot]"
     }
   ]
