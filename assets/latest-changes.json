@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-30 17:05 TWN",
+  "updated": "2026-12-31 17:04 TWN",
   "latestChanges": [
+    {
+      "date": 1798623650000,
+      "committedDate": "2026-12-30T09:40:50Z",
+      "header": "chore: sync latest changes [skip ci]",
+      "repo": ".github",
+      "url": "https://github.com/M2Station/.github/commit/8f0c82dce04a436f6711737c8d4e10fe31c5d732",
+      "sha": "8f0c82d",
+      "login": "github-actions[bot]"
+    },
     {
       "date": 1798598446000,
       "committedDate": "2026-12-30T02:40:46Z",
@@ -81,15 +90,6 @@
       "url": "https://github.com/M2Station/M2_WIKI/commit/738b637bd95bc48cac2fd4ca34f52f59c2197b1b",
       "sha": "738b637",
       "login": "Sebastian Liu"
-    },
-    {
-      "date": 1798362564000,
-      "committedDate": "2026-12-27T09:09:24Z",
-      "header": "chore: sync latest changes [skip ci]",
-      "repo": ".github",
-      "url": "https://github.com/M2Station/.github/commit/7907ee368b1a7b596941f79210cd278f4d762a02",
-      "sha": "7907ee3",
-      "login": "github-actions[bot]"
     }
   ]
 }
