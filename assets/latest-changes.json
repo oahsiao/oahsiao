@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-31 17:04 TWN",
+  "updated": "2027-01-01 17:29 TWN",
   "latestChanges": [
+    {
+      "date": 1798710113000,
+      "committedDate": "2026-12-31T09:41:53Z",
+      "header": "chore: sync latest changes [skip ci]",
+      "repo": ".github",
+      "url": "https://github.com/M2Station/.github/commit/6318279582387ba754f9db04dda95191fdc624a1",
+      "sha": "6318279",
+      "login": "github-actions[bot]"
+    },
     {
       "date": 1798623650000,
       "committedDate": "2026-12-30T09:40:50Z",
@@ -81,15 +90,6 @@
       "url": "https://github.com/M2Station/.github/commit/4da1caf0ac6b93ef4704f4cfb90472294c71f2ff",
       "sha": "4da1caf",
       "login": "github-actions[bot]"
-    },
-    {
-      "date": 1798447350000,
-      "committedDate": "2026-12-28T08:42:30Z",
-      "header": "Add agent prompt section in rs sam automation",
-      "repo": "M2_WIKI",
-      "url": "https://github.com/M2Station/M2_WIKI/commit/738b637bd95bc48cac2fd4ca34f52f59c2197b1b",
-      "sha": "738b637",
-      "login": "Sebastian Liu"
     }
   ]
 }
