@@ -1,6 +1,15 @@
 {
-  "updated": "2027-01-01 17:29 TWN",
+  "updated": "2027-01-02 16:53 TWN",
   "latestChanges": [
+    {
+      "date": 1798797564000,
+      "committedDate": "2027-01-01T09:59:24Z",
+      "header": "chore: sync latest changes [skip ci]",
+      "repo": ".github",
+      "url": "https://github.com/M2Station/.github/commit/5a790b3b7cc2b2c57f940c7b230c20cefebef996",
+      "sha": "5a790b3",
+      "login": "github-actions[bot]"
+    },
     {
       "date": 1798710113000,
       "committedDate": "2026-12-31T09:41:53Z",
@@ -81,15 +90,6 @@
       "url": "https://github.com/M2Station/M2_MSAGUI/commit/f99c614f34de091b93439cb542c05323d3ee04e8",
       "sha": "f99c614",
       "login": "cin0429"
-    },
-    {
-      "date": 1798452326000,
-      "committedDate": "2026-12-28T10:05:26Z",
-      "header": "chore: sync latest changes [skip ci]",
-      "repo": ".github",
-      "url": "https://github.com/M2Station/.github/commit/4da1caf0ac6b93ef4704f4cfb90472294c71f2ff",
-      "sha": "4da1caf",
-      "login": "github-actions[bot]"
     }
   ]
 }
